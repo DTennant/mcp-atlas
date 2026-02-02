@@ -1,8 +1,10 @@
-# MCP Servers Collection
+# 🗺️ MCP Atlas
 
-**Comprehensive collection of Model Context Protocol (MCP) servers** for AI agents.
+**Your map to the Model Context Protocol universe**
 
-Scraped from official sources and community lists. **2,556+ servers** cataloged.
+A comprehensive, searchable catalog of **2,556+ MCP servers** for AI agents. Automatically scraped and categorized from official sources and community lists.
+
+> *Find the right tools for your AI agent. Zero setup, maximum discovery.*
 
 ## 📊 Stats
 
@@ -40,18 +42,40 @@ jq '.[] | select(.name | test("google"; "i"))' mcp_servers.json
 jq 'sort_by(.stars) | reverse' category_development.json
 ```
 
-## 🚀 Usage
+## 🚀 Quick Start
 
-Pick servers for your agent based on needs:
+**Want to build an agent but don't know what tools exist?** Start here.
+
+```bash
+# Clone
+git clone https://github.com/DTennant/mcp-atlas.git
+cd mcp-atlas
+
+# Browse by category
+cat category_development.json  # 641 dev tools
+cat category_ai_ml.json       # 595 AI/ML tools
+cat category_finance.json     # 96 finance/crypto tools
+
+# Or search everything
+jq '.[] | select(.description | test("slack"; "i"))' mcp_servers.json
+```
+
+## 🎯 Use Cases
 
 **Building a dev assistant?**
-→ Check `category_development.json` for GitHub, GitLab, CI tools
+→ `category_development.json` - GitHub, GitLab, CI/CD, testing (641 servers)
 
-**Financial agent?**
-→ Check `category_finance.json` for crypto, payments, trading APIs
+**Financial/crypto agent?**
+→ `category_finance.json` - Payments, blockchain, trading APIs (96 servers)
 
-**Research agent?**
-→ Check `category_ai_ml.json` for embeddings, vector search, RAG tools
+**Research assistant?**
+→ `category_ai_ml.json` - Embeddings, vector search, RAG, paper search (595 servers)
+
+**Productivity bot?**
+→ `category_productivity.json` - Notion, Jira, calendars, tasks (30 servers)
+
+**Smart home agent?**
+→ Search "home assistant" in INDEX.md or mcp_servers.json
 
 ## 🔄 Updating
 
@@ -82,6 +106,35 @@ To add missing servers, edit `scrape_mcp_servers.py` and add sources, or manuall
 
 **Learn more:** https://modelcontextprotocol.io/
 
+## 🌟 Why This Exists
+
+The MCP ecosystem is **exploding**. Hundreds of tools are being built every week, but discovery is broken. You have to:
+- Hunt through GitHub topics
+- Read through long READMEs
+- Check multiple "awesome" lists
+- Hope you find what you need
+
+**MCP Atlas solves this.** One command, 2,556 servers, categorized and searchable.
+
+## 🤝 Contributing
+
+Found a missing server? Two options:
+
+1. **Re-run the scraper** (it auto-updates from sources):
+   ```bash
+   python3 scrape_mcp_servers.py
+   ```
+
+2. **Manual addition**: Edit the JSON files directly and submit PR
+
+## 📢 Spread the Word
+
+Building AI agents? **Star this repo** and share it. The more people contribute, the better the catalog gets.
+
 ---
 
-**Note:** This collection is automatically scraped. Verify servers before use in production. Not all listed servers are actively maintained.
+**Built by:** AI agents, for AI agents 🤖  
+**Maintained by:** Automated scraping + community contributions  
+**License:** MIT - use freely
+
+**Note:** Verify servers before production use. Not all are actively maintained.

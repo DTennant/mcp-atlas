@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Auth0",
+    "url": "https://github.com/auth0/auth0-mcp-server",
+    "description": "** - MCP server for interacting with your Auth0 tenant, supporting creating and modifying actions, applications, forms, logs, resource servers, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136433"
+  },
+  {
+    "name": "Axiom",
+    "url": "https://github.com/axiomhq/mcp-server-axiom",
+    "description": "** - Query and analyze your Axiom logs, traces, and all other event data in natural language",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136453"
+  },
+  {
+    "name": "Bauplan",
+    "url": "https://github.com/BauplanLabs/bauplan-mcp-server",
+    "description": "** - Manage the Bauplan lakehouse: query tables, create data branches, run pipelines, retrieve logs.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136491"
+  },
+  {
+    "name": "Commerce Layer",
+    "url": "https://github.com/commercelayer/mcp-server-metrics",
+    "description": "** - Interact with Commerce Layer Metrics API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136843"
+  },
+  {
+    "name": "Diffusion",
+    "url": "https://github.com/diffusiondata/diffusion-mcp-server",
+    "description": "** - Connect to any Diffusion server to explore topics, create/update topics, manage sessions, configure features like topic views and metrics, and monitor the server.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136995"
+  },
+  {
+    "name": "Dynatrace",
+    "url": "https://github.com/dynatrace-oss/dynatrace-mcp",
+    "description": "** - Manage and interact with the [Dynatrace Platform ](https://www.dynatrace.com/platform) for real-time observability and monitoring.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137015"
+  },
+  {
+    "name": "Globalping",
+    "url": "https://github.com/jsdelivr/globalping-mcp-server",
+    "description": "** - Access a network of thousands of probes to run network commands like ping, traceroute, mtr, http and DNS resolve.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137147"
+  },
+  {
+    "name": "Logfire",
+    "url": "https://github.com/pydantic/logfire-mcp",
+    "description": "** - Provides access to OpenTelemetry traces and metrics through Logfire.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137508"
+  },
+  {
+    "name": "NetApp",
+    "url": "https://github.com/NetApp/mcp",
+    "description": "** - Query metrics, manage volumes, and search across your NetApp systems and services.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137719"
+  },
+  {
+    "name": "Raygun",
+    "url": "https://github.com/MindscapeHQ/mcp-server-raygun",
+    "description": "** - Interact with your crash reporting and real using monitoring data on your Raygun account",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138192"
+  },
+  {
+    "name": "Vercel",
+    "url": "https://vercel.com/docs/mcp/vercel-mcp",
+    "description": "** - Access logs, search docs, and manage projects and deployments.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138724"
+  },
+  {
+    "name": "VictoriaLogs",
+    "url": "https://github.com/VictoriaMetrics-Community/mcp-victorialogs",
+    "description": "** - Integration with [VictoriaLogs APIs](https://docs.victoriametrics.com/victorialogs/querying/#http-api) and [documentation](https://docs.victoriametrics.com/victorialogs/) for working with logs and debugging tasks related to your VictoriaLogs instances.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138739"
+  },
+  {
+    "name": "VictoriaMetrics",
+    "url": "https://github.com/VictoriaMetrics-Community/mcp-victoriametrics",
+    "description": "** - Comprehensive integration with [VictoriaMetrics APIs](https://docs.victoriametrics.com/victoriametrics/url-examples/) and [documentation](https://docs.victoriametrics.com/) for monitoring, observability, and debugging tasks related to your VictoriaMetrics instances.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138744"
+  },
+  {
+    "name": "Descope",
+    "url": "https://github.com/descope-sample-apps/descope-mcp-server",
+    "description": "** - An MCP server to integrate with [Descope](https://descope.com) to search audit logs, manage users, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139645"
+  },
+  {
+    "name": "Fleet",
+    "url": "https://github.com/SimplyMinimal/fleet-mcp",
+    "description": "** - Full Fleet integration for device management, security monitoring, and compliance enforcement. Supports host management, live query execution, policy management, software inventory, vulnerability tracking, and MDM operations. Supports Read-Only and Read-Write modes.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140075"
+  },
+  {
+    "name": "Graylog",
+    "url": "https://github.com/Pranavj17/mcp-server-graylog",
+    "description": "** - Search Graylog logs by absolute/relative timestamps, filter by streams, and debug production issues directly from Claude Desktop.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140330"
+  },
+  {
+    "name": "itemit MCP",
+    "url": "https://github.com/umin-ai/itemit-mcp",
+    "description": "** - itemit is Asset Tracking MCP that manage the inventory, monitoring and location tracking that powers over +300 organizations.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140494"
+  },
+  {
+    "name": "Loki MCP Server",
+    "url": "https://github.com/mo-silent/loki-mcp-server",
+    "description": "** - Python based MCP Server for querying and analyzing logs from Grafana Loki with advanced filtering and authentication support.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140878"
+  },
+  {
+    "name": "MCP-Ambari-API",
+    "url": "https://github.com/call518/MCP-Ambari-API",
+    "description": "** - Model Context Protocol (MCP) server for Apache Ambari API integration. This project provides tools for managing Hadoop clusters, including service operations, configuration management, status monitoring, and request tracking.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141107"
+  },
+  {
+    "name": "mcp-k8s-go",
+    "url": "https://github.com/strowk/mcp-k8s-go",
+    "description": "** - Golang-based Kubernetes server for MCP to browse pods and their logs, events, namespaces and more. Built to be extensible.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141135"
+  },
+  {
+    "name": "NAVER",
+    "url": "https://github.com/pfldy2850/py-mcp-naver",
+    "description": "** (by pfldy2850) - This MCP server provides tools to interact with various Naver services, such as searching blogs, news, books, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141603"
+  },
+  {
+    "name": "Oura Ring",
+    "url": "https://github.com/rajvirtual/oura-mcp-server",
+    "description": "** (by Rajesh Vijay) - MCP Server to access and analyze your Oura Ring data. It provides a structured way to fetch and understand your health metrics.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142076"
+  },
+  {
+    "name": "Prometheus",
+    "url": "https://github.com/pab1it0/prometheus-mcp-server",
+    "description": "** - Query and analyze Prometheus - open-source monitoring system.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142260"
+  },
+  {
+    "name": "Salesforce MCP Server",
+    "url": "https://github.com/tsmztech/mcp-server-salesforce",
+    "description": "** - Comprehensive Salesforce integration with tools for querying records, executing Apex, managing fields/objects, and handling debug logs",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142581"
+  },
+  {
+    "name": "Simple Loki MCP",
+    "url": "https://github.com/ghrud92/simple-loki-mcp",
+    "description": "** - A simple MCP server to query Loki logs using logcli.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142758"
+  },
+  {
+    "name": "System Health",
+    "url": "https://github.com/thanhtung0201/mcp-remote-system-health",
+    "description": "** - The MCP (Multi-Channel Protocol) System Health Monitoring is a robust, real-time monitoring solution designed to provide comprehensive health metrics and alerts for remote Linux servers.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143044"
+  },
+  {
+    "name": "SystemSage",
+    "url": "https://github.com/Tarusharma1/SystemSage",
+    "description": "** - A powerful, cross-platform system management and monitoring tool for Windows, Linux, and macOS.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143050"
+  },
+  {
+    "name": "Harness",
+    "url": "https://github.com/harness/mcp-server",
+    "description": "** - Access and interact with Harness platform data, including pipelines, repositories, logs, and artifact registries.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390296"
+  },
+  {
+    "name": "r-huijts/oorlogsbronnen-mcp",
+    "url": "https://github.com/r-huijts/oorlogsbronnen-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Oorlogsbronnen (War Sources) API integration for accessing historical WWII records, photographs, and documents from the Netherlands (1940-1945)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562581"
+  },
+  {
+    "name": "hanzili/comet-mcp",
+    "url": "https://github.com/hanzili/comet-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e - Connect to Perplexity Comet browser for agentic web browsing, deep research, and real-time task monitoring.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562774"
+  },
+  {
+    "name": "reza-gholizade/k8s-mcp-server",
+    "url": "https://github.com/reza-gholizade/k8s-mcp-server",
+    "description": "\ud83c\udfce\ufe0f \u2601\ufe0f/\ud83c\udfe0 - A Kubernetes Model Context Protocol (MCP) server that provides tools for interacting with Kubernetes clusters through a standardized interface, including API resource discovery, resource management, pod logs, metrics, and events.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562997"
+  },
+  {
+    "name": "rrmistry/tilt-mcp",
+    "url": "https://github.com/rrmistry/tilt-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - A Model Context Protocol server that integrates with Tilt to provide programmatic access to Tilt resources, logs, and management operations for Kubernetes development environments.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563005"
+  },
+  {
+    "name": "txn2/kubefwd",
+    "url": "https://github.com/txn2/kubefwd",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 - Kubernetes bulk port forwarding with service discovery, /etc/hosts management, traffic monitoring, and pod log streaming",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563041"
+  },
+  {
+    "name": "mattjegan/swarmia-mcp",
+    "url": "https://github.com/mattjegan/swarmia-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83c\udf4e \ud83d\udc27 - Read-only MCP server to help gather metrics from [Swarmia](swarmia.com) for quick reporting.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564516"
+  },
+  {
+    "name": "aliafsahnoudeh/wildfire-mcp-server",
+    "url": "https://github.com/aliafsahnoudeh/wildfire-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - MCP server for detecting, monitoring, and analyzing potential wildfires globally using multiple data sources including NASA FIRMS, OpenWeatherMap, and Google Earth Engine.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565053"
+  },
+  {
+    "name": "RomThpt/xrpl-mcp-server",
+    "url": "https://github.com/RomThpt/mcp-xrpl",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - MCP server for the XRP Ledger that provides access to account information, transaction history, and network data. Allows querying ledger objects, submitting transactions, and monitoring the XRPL network.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565618"
+  },
+  {
+    "name": "traceloop/opentelemetry-mcp-server",
+    "url": "https://github.com/traceloop/opentelemetry-mcp-server.git",
+    "description": "\ud83d\udc0d\ud83c\udfe0 - An MCP server for connecting to any OpenTelemetry backend (Datadog, Grafana, Dynatrace, Traceloop, etc.).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565648"
+  },
+  {
+    "name": "smith-and-web/obsidian-mcp-server",
+    "url": "https://github.com/smith-and-web/obsidian-mcp-server",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - SSE-enabled MCP server for remote Obsidian vault management with 29 tools for notes, directories, frontmatter, tags, search, and link operations. Docker-ready with health monitoring.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566015"
+  },
+  {
+    "name": "edgedelta/edgedelta-mcp-server",
+    "url": "https://github.com/edgedelta/edgedelta-mcp-server",
+    "description": "\ud83c\udf96\ufe0f \ud83c\udfce\ufe0f \u2601\ufe0f \u2013 Interact with Edge Delta anomalies, query logs / patterns / events, and pinpoint root causes and optimize your pipelines.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566324"
+  },
+  {
+    "name": "tumf/grafana-loki-mcp",
+    "url": "https://github.com/tumf/grafana-loki-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - An MCP server that allows querying Loki logs through the Grafana API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566417"
+  },
+  {
+    "name": "panther-labs/mcp-panther",
+    "url": "https://github.com/panther-labs/mcp-panther",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udc0d \u2601\ufe0f \ud83c\udf4e - MCP server that enables security professionals to interact with Panther's SIEM platform using natural language for writing detections, querying logs, and managing alerts.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567270"
+  },
+  {
+    "name": "Tommertom/plugwise-mcp",
+    "url": "https://github.com/Tommertom/plugwise-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - TypeScript-based smart home automation server for Plugwise devices with automatic network discovery. Features comprehensive device control for thermostats, switches, smart plugs, energy monitoring, multi-hub management, and real-time climate/power consumption tracking via local network integration.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568279"
+  }
+]

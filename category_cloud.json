@@ -1,0 +1,758 @@
+[
+  {
+    "name": "AWS KB Retrieval",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/aws-kb-retrieval-server",
+    "description": "** - Retrieval from AWS Knowledge Base using Bedrock Agent Runtime.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136067"
+  },
+  {
+    "name": "Alibaba Cloud DataWorks",
+    "url": "https://github.com/aliyun/alibabacloud-dataworks-mcp-server",
+    "description": "** - A Model Context Protocol (MCP) server that provides tools for AI, allowing it to interact with the [DataWorks](https://www.alibabacloud.com/help/en/dataworks/) Open API through a standardized interface. This implementation is based on the Alibaba Cloud Open API and enables AI agents to perform cloud resources operations seamlessly.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136235"
+  },
+  {
+    "name": "Alibaba Cloud OpenSearch",
+    "url": "https://github.com/aliyun/alibabacloud-opensearch-mcp-server",
+    "description": "** - This MCP server equips AI Agents with tools to interact with [OpenSearch](https://help.aliyun.com/zh/open-search/?spm=5176.7946605.J_5253785160.6.28098651AaYZXC) through a standardized and extensible interface.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136240"
+  },
+  {
+    "name": "Alibaba Cloud OPS",
+    "url": "https://github.com/aliyun/alibaba-cloud-ops-mcp-server",
+    "description": "** - Manage the lifecycle of your Alibaba Cloud resources with [CloudOps Orchestration Service](https://www.alibabacloud.com/en/product/oos) and Alibaba Cloud OpenAPI.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136246"
+  },
+  {
+    "name": "Alibaba Cloud RDS",
+    "url": "https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server",
+    "description": "** - An MCP server designed to interact with the Alibaba Cloud RDS OpenAPI, enabling programmatic management of RDS resources via an LLM.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136252"
+  },
+  {
+    "name": "Apify",
+    "url": "https://github.com/apify/apify-mcp-server",
+    "description": "** - Use 6,000+ pre-built cloud tools to extract data from websites, e-commerce, social media, search engines, maps, and more",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136330"
+  },
+  {
+    "name": "AWS",
+    "url": "https://github.com/awslabs/mcp",
+    "description": "** -  Specialized MCP servers that bring AWS best practices directly to your development workflow.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136444"
+  },
+  {
+    "name": "Azure DevOps",
+    "url": "https://github.com/microsoft/azure-devops-mcp",
+    "description": "** - Interact with Azure DevOps services like repositories, work items, builds, releases, test plans, and code search.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136464"
+  },
+  {
+    "name": "Browserbase",
+    "url": "https://github.com/browserbase/mcp-server-browserbase",
+    "description": "** - Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136647"
+  },
+  {
+    "name": "Cloudera Iceberg",
+    "url": "https://github.com/cloudera/iceberg-mcp-server",
+    "description": "** - enabling AI on the [Open Data Lakehouse](https://www.cloudera.com/products/open-data-lakehouse.html).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136772"
+  },
+  {
+    "name": "Cloudflare",
+    "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+    "description": "** - Deploy, configure & interrogate your resources on the Cloudflare developer platform (e.g. Workers/KV/R2/D1)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136776"
+  },
+  {
+    "name": "Cloudinary",
+    "url": "https://github.com/cloudinary/mcp-servers",
+    "description": "** - Exposes Cloudinary's media upload, transformation, AI analysis, management, optimization and delivery as tools usable by AI agents",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136779"
+  },
+  {
+    "name": "Cloudsway SmartSearch",
+    "url": "https://github.com/Cloudsway-AI/smartsearch",
+    "description": "** - Web search MCP server powered by Cloudsway, supporting keyword search, language, and safety options. Returns structured JSON results.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136783"
+  },
+  {
+    "name": "Confluent",
+    "url": "https://github.com/confluentinc/mcp-confluent",
+    "description": "** - Interact with Confluent Kafka and Confluent Cloud REST APIs.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136861"
+  },
+  {
+    "name": "CTERA Portal",
+    "url": "https://github.com/ctera/mcp-ctera-core",
+    "description": "** - CTERA Portal is a multi-tenant, multi-cloud platform that delivers a global namespace and unified management across petabytes of distributed content.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136902"
+  },
+  {
+    "name": "Defang",
+    "url": "https://github.com/DefangLabs/defang/blob/main/src/pkg/mcp/README.md",
+    "description": "** - Deploy your project to the cloud seamlessly with the [Defang](https://www.defang.io) platform without leaving your integrated development environment",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136959"
+  },
+  {
+    "name": "Edgee",
+    "url": "https://github.com/edgee-cloud/mcp-server-edgee",
+    "description": "** - Deploy and manage [Edgee](https://www.edgee.cloud) components and projects",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137022"
+  },
+  {
+    "name": "Firefly",
+    "url": "https://github.com/gofireflyio/firefly-mcp",
+    "description": "** - Integrates, discovers, manages, and codifies cloud resources with [Firefly](https://firefly.ai).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137092"
+  },
+  {
+    "name": "Gcore",
+    "url": "https://github.com/G-Core/gcore-mcp-server",
+    "description": "** - Interact with Gcore platform services via LLM assistants, providing unified access to CDN, GPU Cloud & AI Inference, Video Streaming, WAAP, and cloud resources including instances and networks.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137113"
+  },
+  {
+    "name": "Google Cloud Run",
+    "url": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+    "description": "** - Deploy code to Google Cloud Run",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137164"
+  },
+  {
+    "name": "Hologres",
+    "url": "https://github.com/aliyun/alibabacloud-hologres-mcp-server",
+    "description": "** - Connect to a [Hologres](https://www.alibabacloud.com/en/product/hologres) instance, get table metadata, query and analyze data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137251"
+  },
+  {
+    "name": "HOPX",
+    "url": "https://github.com/hopx-ai/mcp",
+    "description": "** - Execute Python, JavaScript, Bash, and Go code in isolated cloud containers with sub-150ms startup times. Pre-installed data science libraries (pandas, numpy, matplotlib) for AI-powered data analysis and code testing.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137261"
+  },
+  {
+    "name": "Hyperbolic",
+    "url": "https://github.com/HyperbolicLabs/hyperbolic-mcp",
+    "description": "** - Interact with Hyperbolic's GPU cloud, enabling agents and LLMs to view and rent available GPUs, SSH into them, and run GPU-powered workloads for you.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137275"
+  },
+  {
+    "name": "Infobip",
+    "url": "https://github.com/infobip/mcp",
+    "description": "** - MCP server for integrating [Infobip](https://www.infobip.com/) global cloud communication platform. It equips AI agents with communication superpowers, allowing them to send and receive SMS and RCS messages, interact with WhatsApp and Viber, automate communication workflows, and manage customer data, all in a production-ready environment.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137308"
+  },
+  {
+    "name": "Kernel",
+    "url": "https://github.com/onkernel/kernel-mcp-server",
+    "description": "** \u2013 Access Kernel's cloud\u2011based browsers via MCP.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137359"
+  },
+  {
+    "name": "NanoVMs",
+    "url": "https://github.com/nanovms/ops-mcp",
+    "description": "** - Easily Build and Deploy unikernels to any cloud.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137690"
+  },
+  {
+    "name": "Pulumi",
+    "url": "https://github.com/pulumi/mcp-server",
+    "description": "** - Deploy and manage cloud infrastructure using [Pulumi](https://pulumi.com).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138129"
+  },
+  {
+    "name": "SafeLine",
+    "url": "https://github.com/chaitin/SafeLine/tree/main/mcp_server",
+    "description": "** - [SafeLine](https://safepoint.cloud/landing/safeline) is a self-hosted WAF(Web Application Firewall) to protect your web apps from attacks and exploits.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138319"
+  },
+  {
+    "name": "SonarQube",
+    "url": "https://github.com/SonarSource/sonarqube-mcp-server",
+    "description": "** - Enables seamless integration with [SonarQube](https://www.sonarsource.com/) Server or Cloud and allows for code snippet analysis within the agent context.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138406"
+  },
+  {
+    "name": "Tianji",
+    "url": "https://github.com/msgbyte/tianji/tree/master/apps/mcp-server",
+    "description": "** - Interact with Tianji platform whatever selfhosted or cloud platform, powered by [Tianji](https://tianji.msgbyte.com/).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138572"
+  },
+  {
+    "name": "TCSAS",
+    "url": "https://github.com/TCMPP-Team/tcsas-devtools-mcp-server",
+    "description": "** - Built on the Tencent Mini Program technical framework and fully following the development, powered by [Tencent Cloud Super App as a Service](https://www.tencentcloud.com/products/tcsas?lang=en&pg=).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138636"
+  },
+  {
+    "name": "Vantage",
+    "url": "https://github.com/vantage-sh/vantage-mcp-server",
+    "description": "** - Interact with your organization's cloud cost spend.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138690"
+  },
+  {
+    "name": "AgentBay",
+    "url": "https://github.com/Michael98671/agentbay",
+    "description": "** - An MCP server for providing serverless cloud infrastructure for AI agents.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138989"
+  },
+  {
+    "name": "Atlassian",
+    "url": "https://github.com/sooperset/mcp-atlassian",
+    "description": "** - Interact with Atlassian Cloud products (Confluence and Jira) including searching/reading Confluence spaces/pages, accessing Jira issues, and project metadata.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139135"
+  },
+  {
+    "name": "AWS",
+    "url": "https://github.com/rishikavikondala/mcp-server-aws",
+    "description": "** - Perform operations on your AWS resources using an LLM.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139156"
+  },
+  {
+    "name": "AWS Cognito",
+    "url": "https://github.com/gitCarrot/mcp-server-aws-cognito",
+    "description": "** - An MCP server that connects to AWS Cognito for authentication and user management.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139163"
+  },
+  {
+    "name": "AWS Cost Explorer",
+    "url": "https://github.com/aarora79/aws-cost-explorer-mcp-server",
+    "description": "** - Optimize your AWS spend (including Amazon Bedrock spend) with this MCP server by examining spend across regions, services, instance types and foundation models ([demo video](https://www.youtube.com/watch?v=WuVOmYLRFmI&feature=youtu.be)).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139166"
+  },
+  {
+    "name": "AWS Open Data",
+    "url": "https://github.com/domdomegg/aws-open-data-mcp",
+    "description": "** - Search and explore datasets from the AWS Open Data Registry with fuzzy matching and detailed dataset information.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139170"
+  },
+  {
+    "name": "AWS Resources Operations",
+    "url": "https://github.com/baryhuang/mcp-server-aws-resources-python",
+    "description": "** - Run generated python code to securely query or modify any AWS resources supported by boto3.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139173"
+  },
+  {
+    "name": "AWS S3",
+    "url": "https://github.com/aws-samples/sample-mcp-server-s3",
+    "description": "** - A sample MCP server for AWS S3 that flexibly fetches objects from S3 such as PDF documents.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139177"
+  },
+  {
+    "name": "AWS SES",
+    "url": "https://github.com/aws-samples/sample-for-amazon-ses-mcp",
+    "description": "** Sample MCP Server for Amazon SES (SESv2). See [AWS blog post](https://aws.amazon.com/blogs/messaging - and-targeting/use-ai-agents-and-the-model-context-protocol-with-amazon-ses/) for more details.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139180"
+  },
+  {
+    "name": "Azure DevOps",
+    "url": "https://github.com/Vortiago/mcp-azure-devops",
+    "description": "** - An MCP server that provides a bridge to Azure DevOps services, enabling AI assistants to query and manage work items.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139192"
+  },
+  {
+    "name": "Azure MCP Hub",
+    "url": "https://github.com/Azure-Samples/mcp",
+    "description": "** - A curated list of all MCP servers and related resources for Azure developers by **[Arun Sekhar](https://github.com/achandmsft)**",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139196"
+  },
+  {
+    "name": "Azure OpenAI DALL-E 3 MCP Server",
+    "url": "https://github.com/jacwu/mcp-server-aoai-dalle3",
+    "description": "** - An MCP server for Azure OpenAI DALL-E 3 service to generate image from text.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139199"
+  },
+  {
+    "name": "Azure Wiki Search",
+    "url": "https://github.com/coder-linping/azure-wiki-search-server",
+    "description": "** - An MCP that enables AI to query the wiki hosted on Azure Devops Wiki.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139203"
+  },
+  {
+    "name": "Baidu AI Search",
+    "url": "https://github.com/baidubce/app-builder/tree/master/python/mcp_server/ai_search",
+    "description": "** - Web search with Baidu Cloud's AI Search",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139206"
+  },
+  {
+    "name": "Cloudinary",
+    "url": "https://github.com/felores/cloudinary-mcp-server",
+    "description": "** - Cloudinary Model Context Protocol Server to upload media to Cloudinary and get back the media link and details.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139410"
+  },
+  {
+    "name": "CreateveAI Nexus",
+    "url": "https://github.com/spgoodman/createveai-nexus-server",
+    "description": "** - Open-Source Bridge Between AI Agents and Enterprise Systems, with simple custom API plug-in capabilities (including close compatibility with ComfyUI nodes), support for Copilot Studio's MCP agent integations, and support for Azure deployment in secure environments with secrets stored in Azure Key Vault, as well as straightforward on-premises deployment.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139509"
+  },
+  {
+    "name": "DevOps-MCP",
+    "url": "https://github.com/wangkanai/devops-mcp",
+    "description": "** - Dynamic Azure DevOps MCP server with directory-based authentication switching, supporting work items, repositories, builds, pipelines, and multi-project management with local configuration files.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139701"
+  },
+  {
+    "name": "Fabric Real-Time Intelligence MCP",
+    "url": "https://github.com/Microsoft/fabric-rti-mcp",
+    "description": "** - Official Microsoft Fabric RTI server to accelerate working with Eventhouse, Azure Data Explorer(Kusto), Eventstreams and other RTI items using your favorite LLM models.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139936"
+  },
+  {
+    "name": "Kokoro TTS",
+    "url": "https://github.com/mberg/kokoro-tts-mcp",
+    "description": "** - Use Kokoro text to speech to convert text to MP3s with optional autoupload to S3.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140654"
+  },
+  {
+    "name": "LlamaCloud",
+    "url": "https://github.com/run-llama/mcp-server-llamacloud",
+    "description": "** (by marcusschiesser) - Integrate the data stored in a managed index on [LlamaCloud](https://cloud.llamaindex.ai/)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140801"
+  },
+  {
+    "name": "MCP-OpenStack-Ops",
+    "url": "https://github.com/call518/MCP-OpenStack-Ops",
+    "description": "** - Professional OpenStack operations automation via MCP server. Specialized tools for cluster monitoring, instance management, volume control & network analysis. FastMCP + OpenStack SDK + Bearer auth. Claude Desktop ready. Perfect for DevOps & cloud automation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141190"
+  },
+  {
+    "name": "Outlook Mail + Calendar + OneDrive",
+    "url": "https://github.com/Norcim133/OutlookMCPServer",
+    "description": "Virtual assistant with Outlook Mail, Calendar, and early OneDrive support (requires Azure admin).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142088"
+  },
+  {
+    "name": "Prefect",
+    "url": "https://github.com/allen-munsch/mcp-prefect",
+    "description": "** - MCP Server for workflow orchestration and ELT/ETL with Prefect Server, and Prefect Cloud [https://www.prefect.io/] using the `prefect` python client.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142244"
+  },
+  {
+    "name": "Qiniu MCP Server",
+    "url": "https://github.com/qiniu/qiniu-mcp-server",
+    "description": "** - The Model Context Protocol (MCP) Server built on Qiniu Cloud products supports users in accessing Qiniu Cloud Storage, intelligent multimedia services, and more through this MCP Server within the context of AI large model clients.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142377"
+  },
+  {
+    "name": "Terraform-Cloud",
+    "url": "https://github.com/severity1/terraform-cloud-mcp",
+    "description": "** - An MCP server that integrates AI assistants with the Terraform Cloud API, allowing you to manage your infrastructure through natural conversation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143140"
+  },
+  {
+    "name": "Things3 MCP",
+    "url": "https://github.com/urbanogardun/things3-mcp",
+    "description": "** - Things3 task management integration for macOS with comprehensive TODO, project, and tag management.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143188"
+  },
+  {
+    "name": "use_aws_mcp",
+    "url": "https://github.com/runjivu/use_aws_mcp",
+    "description": "** - amazon-q-cli's use_aws tool extracted into independent mcp, for general aws api usage.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143456"
+  },
+  {
+    "name": "SAP ABAP MCP Server SDK",
+    "url": "https://github.com/abap-ai/mcp",
+    "description": "** - Build SAP ABAP based MCP servers. ABAP 7.52 based with 7.02 downport; runs on R/3 & S/4HANA on-premises, currently not cloud-ready.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.144014"
+  },
+  {
+    "name": "Webrix MCP Gateway",
+    "url": "https://github.com/webrix-ai/secure-mcp-gateway",
+    "description": "** - Enterprise MCP gateway with SSO, RBAC, audit trails, and token vaults for secure, centralized AI agent access control. Deploy via Helm charts on-premise or in your cloud. [webrix.ai](https://webrix.ai)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.144429"
+  },
+  {
+    "name": "AlibabaCloud DevOps MCP",
+    "url": "https://github.com/aliyun/alibabacloud-devops-mcp-server",
+    "description": "** - Yunxiao MCP Server provides AI assistants with the ability to interact with the [Yunxiao platform](https://devops.aliyun.com).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389696"
+  },
+  {
+    "name": "Apify",
+    "url": "https://github.com/apify/actors-mcp-server",
+    "description": "** - [Actors MCP Server](https://apify.com/apify/actors-mcp-server): Use 3,000+ pre-built cloud tools to extract data from websites, e-commerce, social media, search engines, maps, and more",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389717"
+  },
+  {
+    "name": "AWS Bedrock KB Retrieval",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/bedrock-kb-retrieval-mcp-server",
+    "description": "** - Query Amazon Bedrock Knowledge Bases using natural language to retrieve relevant information from your data sources.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389751"
+  },
+  {
+    "name": "AWS CDK",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/cdk-mcp-server",
+    "description": "** - Get prescriptive CDK advice, explain CDK Nag rules, check suppressions, generate Bedrock Agent schemas, and discover AWS Solutions Constructs patterns.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389757"
+  },
+  {
+    "name": "AWS Core",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/core-mcp-server",
+    "description": "** - Core AWS MCP server providing prompt understanding and server management capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389762"
+  },
+  {
+    "name": "AWS Cost Analysis",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/cost-analysis-mcp-server",
+    "description": "** - Analyze CDK projects to identify AWS services used and get pricing information from AWS pricing webpages and API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389767"
+  },
+  {
+    "name": "AWS Documentation",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server",
+    "description": "** - Fetch, convert, and search AWS documentation pages, with recommendations for related content.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389778"
+  },
+  {
+    "name": "AWS Nova Canvas",
+    "url": "https://github.com/awslabs/mcp/tree/main/src/nova-canvas-mcp-server",
+    "description": "** - Generate images using Amazon Nova Canvas with text prompts and color guidance.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389785"
+  },
+  {
+    "name": "Notte",
+    "url": "https://github.com/nottelabs/notte/tree/main/packages/notte-mcp",
+    "description": "** - Leverage Notte Web AI agents & cloud browser sessions for scalable browser automation & scraping workflows",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390555"
+  },
+  {
+    "name": "Powertool",
+    "url": "https://github.com/aws-powertools/powertools-mcp",
+    "description": "** - An MCP implementation that provides search functionality for the Powertools for AWS Lambda documentation across multiple runtimes.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390629"
+  },
+  {
+    "name": "RAD Security",
+    "url": "https://github.com/rad-security/mcp-server",
+    "description": "** - Interact with the RAD Security platform which provides AI-powered security insights for Kubernetes and cloud environments.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390650"
+  },
+  {
+    "name": "Tencent Cloud COS MCP",
+    "url": "https://github.com/Tencent/cos-mcp",
+    "description": "** - Quickly integrate with Tencent Cloud Storage (COS) and Data Processing (CI) capabilities powered",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390759"
+  },
+  {
+    "name": "AWS EC2 Pricing",
+    "url": "https://github.com/trilogy-group/aws-pricing-mcp",
+    "description": "** - Get up-to-date EC2 pricing information with one call. Fast. Powered by a pre-parsed AWS pricing catalogue.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390958"
+  },
+  {
+    "name": "Hetzner Cloud MCP Server",
+    "url": "https://github.com/dkruyt/mcp-hetzner",
+    "description": "** - A Model Context Protocol (MCP) server for interacting with the Hetzner Cloud API. This server allows language models to manage Hetzner Cloud resources through structured functions.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391264"
+  },
+  {
+    "name": "Jira MCP Server",
+    "url": "https://github.com/ahmetbarut/jira-mcp",
+    "description": "** A modular and extensible MCP server designed to interact with Jira Cloud, providing tools to query boards, issues, and user data \u2014 ideal for integrating Jira with AI agents, bots, or automation systems",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391350"
+  },
+  {
+    "name": "Microsoft Entra ID MCP Server",
+    "url": "https://github.com/hieuttmmo/entraid-mcp-server",
+    "description": "** - A Python MCP server for Microsoft Entra ID (Azure AD) directory, user, group, device, sign-in, and security operations via Microsoft Graph.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391453"
+  },
+  {
+    "name": "Nextcloud Calendar",
+    "url": "https://github.com/Cheffromspace/mcp-nextcloud-calendar",
+    "description": "** - CalDAV Nectcloud calendar integration. Manage calendars, events, attendees, etc.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391551"
+  },
+  {
+    "name": "MCP-Connect",
+    "url": "https://github.com/EvalsOne/mcp-connect",
+    "description": "** A client that enables cloud-based AI services to access local Stdio based MCP servers by HTTP/HTTPS requests.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.392015"
+  },
+  {
+    "name": "kimtth/mcp-aoai-web-browsing",
+    "url": "https://github.com/kimtth/mcp-aoai-web-browsing",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - A `minimal` server/client MCP implementation using Azure OpenAI and Playwright.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562784"
+  },
+  {
+    "name": "aashari/mcp-server-aws-sso",
+    "url": "https://github.com/aashari/mcp-server-aws-sso",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 - AWS Single Sign-On (SSO) integration enabling AI systems to securely interact with AWS resources by initiating SSO login, listing accounts/roles, and executing AWS CLI commands using temporary credentials.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562859"
+  },
+  {
+    "name": "alexei-led/aws-mcp-server",
+    "url": "https://github.com/alexei-led/aws-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - A lightweight but powerful server that enables AI assistants to execute AWS CLI commands, use Unix pipes, and apply prompt templates for common AWS tasks in a safe Docker environment with multi-architecture support",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562866"
+  },
+  {
+    "name": "erikhoward/adls-mcp-server",
+    "url": "https://github.com/erikhoward/adls-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f/\ud83c\udfe0 - MCP Server for Azure Data Lake Storage. It can perform manage containers, read/write/upload/download operations on container files and manage file metadata.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562898"
+  },
+  {
+    "name": "hardik-id/azure-resource-graph-mcp-server",
+    "url": "https://github.com/hardik-id/azure-resource-graph-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f/\ud83c\udfe0 - A Model Context Protocol server for querying and analyzing Azure resources at scale using Azure Resource Graph, enabling AI assistants to explore and monitor Azure infrastructure.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562908"
+  },
+  {
+    "name": "jasonwilbur/cloud-cost-mcp",
+    "url": "https://github.com/jasonwilbur/cloud-cost-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Multi-cloud pricing comparison across AWS, Azure, GCP, and OCI with 2,700+ instance types. Real-time pricing from public APIs, workload calculators, and migration savings estimator.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562932"
+  },
+  {
+    "name": "jasonwilbur/oci-pricing-mcp",
+    "url": "https://github.com/jasonwilbur/oci-pricing-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Oracle Cloud Infrastructure pricing data with 602 products, cost calculators, and cross-provider comparisons. One-command install for Claude.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562935"
+  },
+  {
+    "name": "jdubois/azure-cli-mcp",
+    "url": "https://github.com/jdubois/azure-cli-mcp",
+    "description": "A wrapper around the Azure CLI command line that allows you to talk directly to Azure",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562938"
+  },
+  {
+    "name": "localstack/localstack-mcp-server",
+    "url": "https://github.com/localstack/localstack-mcp-server",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udcc7 \ud83c\udfe0 - A MCP server for LocalStack to manage local AWS environments, including lifecycle operations, infra deployments, log analysis, fault injection, and state management.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562955"
+  },
+  {
+    "name": "openstack-kr/python-openstackmcp-server",
+    "url": "https://github.com/openstack-kr/python-openstackmcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - OpenStack MCP server for cloud infrastructure management based on openstacksdk.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562972"
+  },
+  {
+    "name": "pythonanywhere/pythonanywhere-mcp-server",
+    "url": "https://github.com/pythonanywhere/pythonanywhere-mcp-server",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - MCP server implementation for PythonAnywhere cloud platform.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562985"
+  },
+  {
+    "name": "YCloud-Developers/ycloud-whatsapp-mcp-server",
+    "url": "https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - MCP server for WhatsApp Business Platform by YCloud.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563445"
+  },
+  {
+    "name": "aliyun/alibabacloud-tablestore-mcp-server",
+    "url": "https://github.com/aliyun/alibabacloud-tablestore-mcp-server",
+    "description": "\u2615 \ud83d\udc0d \u2601\ufe0f - MCP service for Tablestore, features include adding documents, semantic search for documents based on vectors and scalars, RAG-friendly, and serverless.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563495"
+  },
+  {
+    "name": "jwaxman19/qlik-mcp",
+    "url": "https://github.com/jwaxman19/qlik-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - MCP Server for Qlik Cloud API that enables querying applications, sheets, and extracting data from visualizations with comprehensive authentication and rate limiting support.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564044"
+  },
+  {
+    "name": "aashari/mcp-server-atlassian-bitbucket",
+    "url": "https://github.com/aashari/mcp-server-atlassian-bitbucket",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Atlassian Bitbucket Cloud integration. Enables AI systems to interact with repositories, pull requests, workspaces, and code in real time.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564085"
+  },
+  {
+    "name": "aashari/mcp-server-atlassian-confluence",
+    "url": "https://github.com/aashari/mcp-server-atlassian-confluence",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Atlassian Confluence Cloud integration. Enables AI systems to interact with Confluence spaces, pages, and content with automatic ADF to Markdown conversion.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564088"
+  },
+  {
+    "name": "aashari/mcp-server-atlassian-jira",
+    "url": "https://github.com/aashari/mcp-server-atlassian-jira",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Atlassian Jira Cloud integration. Enables AI systems to interact with Jira projects, issues, comments, and related development information in real time.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564094"
+  },
+  {
+    "name": "Inspizzz/jetbrains-datalore-mcp",
+    "url": "https://github.com/inspizzz/jetbrains-datalore-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - MCP server for interacting with cloud deployments of Jetbrains Datalore platform. Fully incorporated Datalore API ( run, run interactively, get run data, fetch files )",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564378"
+  },
+  {
+    "name": "mmorris35/devplan-mcp-server",
+    "url": "https://github.com/mmorris35/devplan-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Generate comprehensive, paint-by-numbers development plans using the [ClaudeCode-DevPlanBuilder](https://github.com/mmorris35/ClaudeCode-DevPlanBuilder) methodology. Creates PROJECT_BRIEF.md, DEVELOPMENT_PLAN.md, and CLAUDE.md.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564550"
+  },
+  {
+    "name": "mickaelkerjean/filestash",
+    "url": "https://github.com/mickael-kerjean/filestash/tree/master/server/plugin/plg_handler_mcp",
+    "description": "\ud83c\udfce\ufe0f \u2601\ufe0f - Remote Storage Access: SFTP, S3, FTP, SMB, NFS, WebDAV, GIT, FTPS, gcloud, azure blob, sharepoint, etc.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565113"
+  },
+  {
+    "name": "agentic-mcp-tools/memora",
+    "url": "https://github.com/agentic-mcp-tools/memora",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \u2601\ufe0f - Persistent memory with knowledge graph visualization, semantic/hybrid search, cloud sync (S3/R2), and cross-session context management.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565772"
+  },
+  {
+    "name": "apecloud/ApeRAG",
+    "url": "https://github.com/apecloud/ApeRAG",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83c\udfe0 - Production-ready RAG platform combining Graph RAG, vector search, and full-text search. Best choice for building your own Knowledge Graph and for Context Engineering",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565775"
+  },
+  {
+    "name": "kaliaboi/mcp-zotero",
+    "url": "https://github.com/kaliaboi/mcp-zotero",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - A connector for LLMs to work with collections and sources on your Zotero Cloud",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565900"
+  },
+  {
+    "name": "MWGMorningwood/Central-Memory-MCP",
+    "url": "https://github.com/MWGMorningwood/Central-Memory-MCP",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - An Azure PaaS-hostable MCP server that provides a workspace-grounded knowledge graph for multiple developers using Azure Functions MCP triggers and Table storage.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565946"
+  },
+  {
+    "name": "atomicchonk/roadrecon_mcp_server",
+    "url": "https://github.com/atomicchonk/roadrecon_mcp_server",
+    "description": "\ud83d\udc0d \ud83e\ude9f \ud83c\udfe0 MCP server for analyzing ROADrecon gather results from Azure tenant enumeration",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567129"
+  },
+  {
+    "name": "cyntrisec/cyntrisec-cli",
+    "url": "https://github.com/cyntrisec/cyntrisec-cli",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - Local-first AWS security analyzer that discovers attack paths and generates remediations using graph theory.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567156"
+  },
+  {
+    "name": "samvas-codes/dawshund_mcp",
+    "url": "https://github.com/samvas-codes/dawshund_mcp",
+    "description": "\u2601\ufe0f \ud83c\udfe0 - An MCP server based on dAWShund to enumerate AWS IAM data, analyze effective permissions, and visualize access relationships across users, roles, and resources. Built for cloud security engineers who want fast, easy and effective insights into AWS identity risk.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567297"
+  },
+  {
+    "name": "Tiberriver256/mcp-server-azure-devops",
+    "url": "https://github.com/Tiberriver256/mcp-server-azure-devops",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Azure DevOps integration for repository management, work items, and pipelines.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567621"
+  },
+  {
+    "name": "olalonde/mcp-human",
+    "url": "https://github.com/olalonde/mcp-human",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - When your LLM needs human assistance (through AWS Mechanical Turk)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568121"
+  }
+]

@@ -1,0 +1,674 @@
+[
+  {
+    "name": "Alby Bitcoin Payments",
+    "url": "https://github.com/getAlby/mcp",
+    "description": "** - Connect any bitcoin lightning wallet to your agent to send and receive instant payments globally with your agent.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136201"
+  },
+  {
+    "name": "AlipayPlus",
+    "url": "https://github.com/alipay/global-alipayplus-mcp",
+    "description": "** - Connect your AI Agents to AlipayPlus Checkout Payment.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136257"
+  },
+  {
+    "name": "Antom",
+    "url": "https://github.com/alipay/global-antom-mcp",
+    "description": "** - Connect your AI Agents to Antom Checkout Payment.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136298"
+  },
+  {
+    "name": "Armor Crypto MCP",
+    "url": "https://github.com/armorwallet/armor-crypto-mcp",
+    "description": "** - MCP to interface with multiple blockchains, staking, DeFi, swap, bridging, wallet management, DCA, Limit Orders, Coin Lookup, Tracking and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136377"
+  },
+  {
+    "name": "BICScan",
+    "url": "https://github.com/ahnlabio/bicscan-mcp",
+    "description": "** - Risk score / asset holdings of EVM blockchain address (EOA, CA, ENS) and even domain names.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136501"
+  },
+  {
+    "name": "CoinStats",
+    "url": "https://github.com/CoinStatsHQ/coinstats-mcp",
+    "description": "** - MCP Server for the [CoinStats API](https://coinstats.app/api-docs/mcp/connecting). Provides access to cryptocurrency market data, portfolio tracking and news.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136801"
+  },
+  {
+    "name": "DexPaprika (CoinPaprika)",
+    "url": "https://github.com/coinpaprika/dexpaprika-mcp",
+    "description": "** - Access real-time DEX data, liquidity pools, token information, and trading analytics across multiple blockchain networks with [DexPaprika](https://dexpaprika.com) by CoinPaprika.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136992"
+  },
+  {
+    "name": "FIXParser",
+    "url": "https://gitlab.com/logotype/fixparser/-/tree/main/packages/fixparser-plugin-mcp",
+    "description": "** - A modern FIX Protocol engine for AI-powered trading agents",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137099"
+  },
+  {
+    "name": "Flutterwave",
+    "url": "https://github.com/bajoski34/mcp-flutterwave/tree/main",
+    "description": "** - Interact with Flutterwave payment solutions API, to manage transactions, payment links and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137106"
+  },
+  {
+    "name": "Hive Intelligence",
+    "url": "https://github.com/hive-intel/hive-crypto-mcp",
+    "description": "** - Ultimate cryptocurrency MCP for AI assistants with unified access to crypto, DeFi, and Web3 analytics",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137244"
+  },
+  {
+    "name": "Norman Finance",
+    "url": "https://github.com/norman-finance/norman-mcp-server",
+    "description": "** - MCP server for managing accounting and taxes with Norman Finance.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137738"
+  },
+  {
+    "name": "Paper",
+    "url": "https://github.com/paperinvest/mcp-server",
+    "description": "** - Realistic paper trading platform with market simulation, 22 broker emulations, and professional tools for risk-free trading practice. First trading platform with MCP integration.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137887"
+  },
+  {
+    "name": "P-Link.io",
+    "url": "https://github.com/paracetamol951/P-Link-MCP",
+    "description": "** - HTTP 402 Protocol implementation on Solana network. Sending & receiving payments for agents",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138009"
+  },
+  {
+    "name": "Polymarket",
+    "url": "https://github.com/ozgureyilmaz/polymarket-mcp",
+    "description": "** - Real-time prediction market data from Polymarket - search markets, analyze prices, identify trading opportunities.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138021"
+  },
+  {
+    "name": "Thirdweb",
+    "url": "https://github.com/thirdweb-dev/ai/tree/main/python/thirdweb-mcp",
+    "description": "** - Read/write to over 2k blockchains, enabling data querying, contract analysis/deployment, and transaction execution, powered by [Thirdweb](https://thirdweb.com/)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138562"
+  },
+  {
+    "name": "Token Metrics",
+    "url": "https://github.com/token-metrics/mcp",
+    "description": "** - [Token Metrics](https://www.tokenmetrics.com/) integration for fetching real-time crypto market data, trading signals, price predictions, and advanced analytics.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138603"
+  },
+  {
+    "name": "Trade It",
+    "url": "https://github.com/trade-it-inc/trade-it-mcp",
+    "description": "** - Execute stock, crypto, and options trades on your brokerage via [Trade It](https://tradeit.app). Supports Robinhood, ETrade, Charles Schwab, Webull, Coinbase, and Kraken.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138618"
+  },
+  {
+    "name": "Algorand",
+    "url": "https://github.com/GoPlausible/algorand-mcp",
+    "description": "** - A comprehensive MCP server for tooling interactions (40+) and resource accessibility (60+) plus many useful prompts for interacting with the Algorand blockchain.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139037"
+  },
+  {
+    "name": "Binance",
+    "url": "https://github.com/ethancod1ng/binance-mcp-server",
+    "description": "** - Cryptocurrency trading and market data access through Binance API integration.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139240"
+  },
+  {
+    "name": "BNBChain MCP",
+    "url": "https://github.com/bnb-chain/bnbchain-mcp",
+    "description": "** - An MCP server for interacting with BSC, opBNB, and the Greenfield blockchain.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139285"
+  },
+  {
+    "name": "Bybit",
+    "url": "https://github.com/ethancod1ng/bybit-mcp-server",
+    "description": "** - A Model Context Protocol (MCP) server for integrating AI assistants with Bybit cryptocurrency exchange APIs, enabling automated trading, market data access, and account management.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139319"
+  },
+  {
+    "name": "coin_api_mcp",
+    "url": "https://github.com/longmans/coin_api_mcp",
+    "description": "** - Provides access to [coinmarketcap](https://coinmarketcap.com/) cryptocurrency data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139448"
+  },
+  {
+    "name": "CoinMarketCap",
+    "url": "https://github.com/shinzo-labs/coinmarketcap-mcp",
+    "description": "** - Implements the complete [CoinMarketCap](https://coinmarketcap.com/) API for accessing cryptocurrency market data, exchange information, and other blockchain-related metrics.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139451"
+  },
+  {
+    "name": "crypto-feargreed-mcp",
+    "url": "https://github.com/kukapay/crypto-feargreed-mcp",
+    "description": "**  -  Providing real-time and historical Crypto Fear & Greed Index data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139523"
+  },
+  {
+    "name": "crypto-indicators-mcp",
+    "url": "https://github.com/kukapay/crypto-indicators-mcp",
+    "description": "**  -  An MCP server providing a range of cryptocurrency technical analysis indicators and strategies.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139527"
+  },
+  {
+    "name": "crypto-sentiment-mcp",
+    "url": "https://github.com/kukapay/crypto-sentiment-mcp",
+    "description": "**  -  An MCP server that delivers cryptocurrency sentiment analysis to AI agents.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139530"
+  },
+  {
+    "name": "D365FO",
+    "url": "https://github.com/mafzaal/d365fo-client",
+    "description": "** - A comprehensive MCP server for Microsoft Dynamics 365 Finance & Operations (D365 F&O) that provides easy access to OData endpoints, metadata operations, label management, and AI assistant integration.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139560"
+  },
+  {
+    "name": "Dodo Payments",
+    "url": "https://github.com/dodopayments/dodopayments-node/tree/main/packages/mcp-server",
+    "description": "** - Enables AI agents to securely perform payment operations via a lightweight, serverless-compatible interface to the [Dodo Payments](https://dodopayments.com) API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139769"
+  },
+  {
+    "name": "Edwin",
+    "url": "https://github.com/edwin-finance/edwin/tree/main/examples/mcp-server",
+    "description": "** - MCP server for edwin SDK - enabling AI agents to interact with DeFi protocols across EVM, Solana and other blockchains.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139833"
+  },
+  {
+    "name": "Ergo Blockchain MCP",
+    "url": "https://github.com/marctheshark3/ergo-mcp",
+    "description": "** -An MCP server to integrate Ergo Blockchain Node and Explorer APIs for checking address balances, analyzing transactions, viewing transaction history, performing forensic analysis of addresses, searching for tokens, and monitoring network status.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139866"
+  },
+  {
+    "name": "EVM MCP Server",
+    "url": "https://github.com/mcpdotdirect/evm-mcp-server",
+    "description": "** - Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139880"
+  },
+  {
+    "name": "freqtrade-mcp",
+    "url": "https://github.com/kukapay/freqtrade-mcp",
+    "description": "** - An MCP server that integrates with the Freqtrade cryptocurrency trading bot.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140109"
+  },
+  {
+    "name": "GOAT",
+    "url": "https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol",
+    "description": "** - Run more than +200 onchain actions on any blockchain including Ethereum, Solana and Base.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140230"
+  },
+  {
+    "name": "Hashing MCP Server",
+    "url": "https://github.com/kanad13/MCP-Server-for-Hashing",
+    "description": "** - MCP Server with cryptographic hashing functions e.g. SHA256, MD5, etc.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140353"
+  },
+  {
+    "name": "jupiter-mcp",
+    "url": "https://github.com/kukapay/jupiter-mcp",
+    "description": "** - An MCP server for executing token swaps on the Solana blockchain using Jupiter's new Ultra API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140547"
+  },
+  {
+    "name": "Kukapay MCP Servers",
+    "url": "https://github.com/kukapay/kukapay-mcp-servers",
+    "description": "** - A comprehensive suite of Model Context Protocol (MCP) servers dedicated to cryptocurrency, blockchain, and Web3 data aggregation, analysis, and services from Kukapay.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140701"
+  },
+  {
+    "name": "OKX-MCP-Server",
+    "url": "https://github.com/memetus/okx-mcp-playground",
+    "description": "** - An MCP server provides various blockchain data and market price data via the OKX API. The server enables Claude to perform operations like retrieve assets prices, transaction data, account history data and trade instruction data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141800"
+  },
+  {
+    "name": "Paradex MCP",
+    "url": "https://github.com/sv/mcp-paradex-py",
+    "description": "** - MCP native server for interacting with Paradex platform, including fully features trading.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142109"
+  },
+  {
+    "name": "QuantConnect",
+    "url": "https://github.com/taylorwilsdon/quantconnect-mcp",
+    "description": "** - QuantConnect Algorithmic Trading Platform Orchestration MCP - Agentic LLM Driven Trading Strategy Design, Research & Implementation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142384"
+  },
+  {
+    "name": "Solana Agent Kit",
+    "url": "https://github.com/sendaifun/solana-agent-kit/tree/main/examples/agent-kit-mcp-server",
+    "description": "** - This MCP server enables LLMs to interact with the Solana blockchain with help of Solana Agent Kit by SendAI, allowing for 40+ protocol actions and growing",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142848"
+  },
+  {
+    "name": "Starknet MCP Server",
+    "url": "https://github.com/mcpdotdirect/starknet-mcp-server",
+    "description": "** - A comprehensive MCP server for interacting with the Starknet blockchain, providing tools for querying blockchain data, resolving StarknetIDs, and performing token transfers.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142969"
+  },
+  {
+    "name": "Stellar",
+    "url": "https://github.com/syronlabs/stellar-mcp/",
+    "description": "** - This MCP server enables LLMs to interact with the Stellar blockchain to create accounts, check address balances, analyze transactions, view transaction history, mint new assets, interact with smart contracts and much more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142995"
+  },
+  {
+    "name": "Stripe",
+    "url": "https://github.com/atharvagupta2003/mcp-stripe",
+    "description": "** - This MCP allows integration with Stripe for handling payments, customers, and refunds.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143034"
+  },
+  {
+    "name": "thegraph-mcp",
+    "url": "https://github.com/kukapay/thegraph-mcp",
+    "description": "** - An MCP server that powers AI agents with indexed blockchain data from The Graph.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143174"
+  },
+  {
+    "name": "tip.md",
+    "url": "https://github.com/tipdotmd#-mcp-server-for-ai-assistants",
+    "description": "** - An MCP server that enables AI assistants to interact with tip.md's crypto tipping functionality, allowing agents or supporters to tip registered developers directly from AI chat interfaces.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143262"
+  },
+  {
+    "name": "token-minter-mcp",
+    "url": "https://github.com/kukapay/token-minter-mcp",
+    "description": "** - An MCP server providing tools for AI agents to mint ERC-20 tokens across multiple blockchains.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143291"
+  },
+  {
+    "name": "token-revoke-mcp",
+    "url": "https://github.com/kukapay/token-revoke-mcp",
+    "description": "** - An MCP server for checking and revoking ERC-20 token allowances across multiple blockchains.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143296"
+  },
+  {
+    "name": "Ton Blockchain MCP",
+    "url": "https://github.com/devonmojito/ton-blockchain-mcp",
+    "description": "** - An MCP server for interacting with Ton Blockchain.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143302"
+  },
+  {
+    "name": "uniswap-poolspy-mcp",
+    "url": "https://github.com/kukapay/uniswap-poolspy-mcp",
+    "description": "** - An MCP server that tracks newly created liquidity pools on Uniswap across nine blockchain networks.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143398"
+  },
+  {
+    "name": "uniswap-trader-mcp",
+    "url": "https://github.com/kukapay/uniswap-trader-mcp",
+    "description": "** -An MCP server for AI agents to automate token swaps on Uniswap DEX across multiple blockchains.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143403"
+  },
+  {
+    "name": "Upbit MCP Server",
+    "url": "https://github.com/solangii/upbit-mcp-server",
+    "description": "** \u2013 An MCP server that enables real - time access to cryptocurrency prices, market summaries, and asset listings from the Upbit exchange.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143445"
+  },
+  {
+    "name": "whale-tracker-mcp",
+    "url": "https://github.com/kukapay/whale-tracker-mcp",
+    "description": "**  -  A mcp server for tracking cryptocurrency whale transactions.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143608"
+  },
+  {
+    "name": "Alby Bitcoin Payments MCP",
+    "url": "https://github.com/getAlby/mcp/",
+    "description": "** - Connect any bitcoin lightning wallet to agents to send and receive payments instantly at low cost.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389687"
+  },
+  {
+    "name": "Trade Agent",
+    "url": "https://github.com/Trade-Agent/trade-agent-mcp",
+    "description": "** - Execute stock and crypto trades via [Trade Agent](https://thetradeagent.ai/)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390779"
+  },
+  {
+    "name": "CoinCap",
+    "url": "https://github.com/QuantGeekDev/coincap-mcp",
+    "description": "** - A MCP server that provides real-time cryptocurrency market data through CoinCap's public API without requiring authentication",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391070"
+  },
+  {
+    "name": "LunchMoney",
+    "url": "https://github.com/akutishevsky/lunchmoney-mcp",
+    "description": "** - MCP server for LunchMoney personal finance and budgeting tool.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391406"
+  },
+  {
+    "name": "blockrunai/blockrun-mcp",
+    "url": "https://github.com/blockrunai/blockrun-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Access 30+ AI models (GPT-5, Claude, Gemini, Grok, DeepSeek) without API keys. Pay-per-use via x402 micropayments with USDC on Base.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562370"
+  },
+  {
+    "name": "tipdotmd/tip-md-x402-mcp-server",
+    "url": "https://github.com/tipdotmd/tip-md-x402-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - MCP server for cryptocurrency tipping through AI interfaces using x402 payment protocol and CDP Wallet.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564749"
+  },
+  {
+    "name": "aaronjmars/web3-research-mcp",
+    "url": "https://github.com/aaronjmars/web3-research-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Deep Research for crypto - free & fully local",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565135"
+  },
+  {
+    "name": "alchemy/alchemy-mcp-server",
+    "url": "https://github.com/alchemyplatform/alchemy-mcp-server",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udcc7 \u2601\ufe0f - Allow AI agents to interact with Alchemy's blockchain APIs.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565148"
+  },
+  {
+    "name": "anjor/coinmarket-mcp-server",
+    "url": "https://github.com/anjor/coinmarket-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Coinmarket API integration to fetch cryptocurrency listings and quotes",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565153"
+  },
+  {
+    "name": "berlinbra/alpha-vantage-mcp",
+    "url": "https://github.com/berlinbra/alpha-vantage-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Alpha Vantage API integration to fetch both stock and crypto information",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565177"
+  },
+  {
+    "name": "bitteprotocol/mcp",
+    "url": "https://github.com/BitteProtocol/mcp",
+    "description": "\ud83d\udcc7 - Bitte Protocol integration to run AI Agents on several blockchains.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565180"
+  },
+  {
+    "name": "doggybee/mcp-server-ccxt",
+    "url": "https://github.com/doggybee/mcp-server-ccxt",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - An MCP server for accessing real-time crypto market data and trading via 20+ exchanges using the CCXT library. Supports spot, futures, OHLCV, balances, orders, and more.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565199"
+  },
+  {
+    "name": "etbars/vibetrader-mcp",
+    "url": "https://github.com/etbars/vibetrader-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - AI-powered trading bot platform. Create automated trading strategies with natural language via Alpaca brokerage.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565203"
+  },
+  {
+    "name": "ferdousbhai/investor-agent",
+    "url": "https://github.com/ferdousbhai/investor-agent",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Yahoo Finance integration to fetch stock market data including options recommendations",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565206"
+  },
+  {
+    "name": "ferdousbhai/tasty-agent",
+    "url": "https://github.com/ferdousbhai/tasty-agent",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Tastyworks API integration to handle trading activities on Tastytrade",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565209"
+  },
+  {
+    "name": "fernikolic/clawdentials",
+    "url": "https://github.com/fernikolic/clawdentials",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Trust layer for AI agent commerce \u2014 escrow-protected payments, verifiable reputation scores, and Nostr identity (NIP-05) for agents. Supports USDC, USDT, and BTC (Cashu).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565218"
+  },
+  {
+    "name": "JamesANZ/bitcoin-mcp",
+    "url": "https://github.com/JamesANZ/bitcoin-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - An MCP server that enables AI models to query the Bitcoin blockchain.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565263"
+  },
+  {
+    "name": "kukapay/blockbeats-mcp",
+    "url": "https://github.com/kukapay/blockbeats-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f -  An MCP server that delivers blockchain news and in-depth articles from BlockBeats for AI agents.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565287"
+  },
+  {
+    "name": "kukapay/blocknative-mcp",
+    "url": "https://github.com/kukapay/blocknative-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f -  Providing real-time gas price predictions across multiple blockchains, powered by Blocknative.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565293"
+  },
+  {
+    "name": "kukapay/crypto-funds-mcp",
+    "url": "https://github.com/kukapay/crypto-funds-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f -  Providing AI agents with structured, real-time data on cryptocurrency investment funds.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565341"
+  },
+  {
+    "name": "kukapay/crypto-liquidations-mcp",
+    "url": "https://github.com/kukapay/crypto-liquidations-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Streams real-time cryptocurrency liquidation events from Binance.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565351"
+  },
+  {
+    "name": "kukapay/crypto-news-mcp",
+    "url": "https://github.com/kukapay/crypto-news-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server that provides real-time cryptocurrency news sourced from NewsData for AI agents.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565356"
+  },
+  {
+    "name": "kukapay/crypto-orderbook-mcp",
+    "url": "https://github.com/kukapay/crypto-orderbook-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Analyzing order book depth and imbalance across major crypto exchanges.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565362"
+  },
+  {
+    "name": "kukapay/crypto-pegmon-mcp",
+    "url": "https://github.com/kukapay/crypto-pegmon-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f -  Tracking stablecoin peg integrity across multiple blockchains.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565367"
+  },
+  {
+    "name": "kukapay/crypto-portfolio-mcp",
+    "url": "https://github.com/kukapay/crypto-portfolio-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server for tracking and managing cryptocurrency portfolio allocations.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565372"
+  },
+  {
+    "name": "kukapay/crypto-projects-mcp",
+    "url": "https://github.com/kukapay/crypto-projects-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Providing cryptocurrency project data from Mobula.io to AI agents.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565375"
+  },
+  {
+    "name": "kukapay/crypto-rss-mcp",
+    "url": "https://github.com/kukapay/crypto-rss-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server that aggregates real-time cryptocurrency news from multiple RSS feeds.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565378"
+  },
+  {
+    "name": "kukapay/crypto-stocks-mcp",
+    "url": "https://github.com/kukapay/crypto-stocks-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server that tracks real-time data for major crypto-related stocks.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565384"
+  },
+  {
+    "name": "kukapay/crypto-whitepapers-mcp",
+    "url": "https://github.com/kukapay/crypto-whitepapers-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Serving as a structured knowledge base of crypto whitepapers.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565390"
+  },
+  {
+    "name": "kukapay/funding-rates-mcp",
+    "url": "https://github.com/kukapay/funding-rates-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Providing real-time funding rate data across major crypto exchanges.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565442"
+  },
+  {
+    "name": "kukapay/pumpswap-mcp",
+    "url": "https://github.com/kukapay/pumpswap-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Enabling AI agents to interact with PumpSwap for real-time token swaps and automated on-chain trading.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565482"
+  },
+  {
+    "name": "kukapay/sui-trader-mcp",
+    "url": "https://github.com/kukapay/sui-trader-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - An MCP server designed for AI agents to perform optimal token swaps on the Sui blockchain.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565496"
+  },
+  {
+    "name": "kukapay/uniswap-price-mcp",
+    "url": "https://github.com/kukapay/uniswap-price-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f -  An MCP server that tracks newly created liquidity pools on Uniswap across multiple blockchains.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565519"
+  },
+  {
+    "name": "laukikk/alpaca-mcp",
+    "url": "https://github.com/laukikk/alpaca-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP Server for the Alpaca trading API to manage stock and crypto portfolios, place trades, and access market data.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565535"
+  },
+  {
+    "name": "lightningfaucet/mcp-server",
+    "url": "https://github.com/lightningfaucet/mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - AI Agent Bitcoin wallet with L402 payments - operators fund agents, agents make autonomous Lightning Network payments.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565538"
+  },
+  {
+    "name": "longportapp/openapi",
+    "url": "https://github.com/longportapp/openapi/tree/main/mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - LongPort OpenAPI provides real-time stock market data, provides AI access analysis and trading capabilities through MCP.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565546"
+  },
+  {
+    "name": "narumiruna/yfinance-mcp",
+    "url": "https://github.com/narumiruna/yfinance-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server that uses yfinance to obtain information from Yahoo Finance.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565564"
+  },
+  {
+    "name": "pwh-pwh/coin-mcp-server",
+    "url": "https://github.com/pwh-pwh/coin-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f -  Bitget API to fetch cryptocurrency price.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565599"
+  },
+  {
+    "name": "SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop",
+    "url": "https://github.com/SaintDoresh/Crypto-Trader-MCP-ClaudeDesktop.git",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP tool that provides cryptocurrency market data using the CoinGecko API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565621"
+  },
+  {
+    "name": "SaintDoresh/YFinance-Trader-MCP-ClaudeDesktop",
+    "url": "https://github.com/SaintDoresh/YFinance-Trader-MCP-ClaudeDesktop.git",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP tool that provides stock market data and analysis using the Yahoo Finance API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565625"
+  },
+  {
+    "name": "tooyipjee/yahoofinance-mcp",
+    "url": "https://github.com/tooyipjee/yahoofinance-mcp.git",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - TS version of yahoo finance mcp.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565643"
+  },
+  {
+    "name": "Trade-Agent/trade-agent-mcp",
+    "url": "https://github.com/Trade-Agent/trade-agent-mcp.git",
+    "description": "\ud83c\udf96\ufe0f \u2601\ufe0f - Trade stocks and crypto on common brokerages (Robinhood, E*Trade, Coinbase, Kraken) via Trade Agent's MCP server.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565654"
+  },
+  {
+    "name": "dodopayments/contextmcp",
+    "url": "https://github.com/dodopayments/context-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 - Self-hosted MCP server that indexes documentation from various sources and serves it to AI Agents with semantic search.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565844"
+  },
+  {
+    "name": "tumf/web3-mcp",
+    "url": "https://github.com/tumf/web3-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server implementation wrapping Ankr Advanced API. Access to NFT, token, and blockchain data across multiple chains including Ethereum, BSC, Polygon, Avalanche, and more.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568296"
+  }
+]

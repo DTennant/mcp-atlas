@@ -1,0 +1,506 @@
+[
+  {
+    "name": "ActionKit by Paragon",
+    "url": "https://github.com/useparagon/paragon-mcp",
+    "description": "** - Connect to 130+ SaaS integrations (e.g. Slack, Salesforce, Gmail) with Paragon\u2019s [ActionKit](https://www.useparagon.com/actionkit) API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136146"
+  },
+  {
+    "name": "CB Insights",
+    "url": "https://github.com/cbinsights/cbi-mcp-server",
+    "description": "** - Use the [CB Insights](https://www.cbinsights.com) MCP Server to connect to [ChatCBI](https://www.cbinsights.com/chatcbi/)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136697"
+  },
+  {
+    "name": "Elastic Email",
+    "url": "https://github.com/ElasticEmail/elasticemail-mcp-server",
+    "description": "** - Elastic Email MCP Server delivers full-scale email capabilities to the next generation of AI agents and MCP-compatible environments.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137037"
+  },
+  {
+    "name": "Glean",
+    "url": "https://github.com/gleanwork/mcp-server",
+    "description": "** - Enterprise search and chat using Glean's API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137143"
+  },
+  {
+    "name": "Graphlit",
+    "url": "https://github.com/graphlit/graphlit-mcp-server",
+    "description": "** - Ingest anything from Slack to Gmail to podcast feeds, in addition to web crawling, into a searchable [Graphlit](https://www.graphlit.com) project.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137188"
+  },
+  {
+    "name": "Inbox Zero",
+    "url": "https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server",
+    "description": "** - AI personal assistant for email [Inbox Zero](https://www.getinboxzero.com)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137301"
+  },
+  {
+    "name": "Knit MCP Server",
+    "url": "https://developers.getknit.dev/docs/knit-mcp-server-getting-started",
+    "description": "** - Production-ready remote MCP servers that enable you to connect with 10000+ tools across CRM, HRIS, Payroll, Accounting, ERP, Calendar, Expense Management, and Chat categories.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137395"
+  },
+  {
+    "name": "Knock MCP Server",
+    "url": "https://github.com/knocklabs/agent-toolkit#model-context-protocol-mcp",
+    "description": "** - Send product and customer messaging across email, in-app, push, SMS, Slack, MS Teams.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137399"
+  },
+  {
+    "name": "LinkedIn MCP Runner",
+    "url": "https://github.com/ertiqah/linkedin-mcp-runner",
+    "description": "** - Write, edit, and schedule LinkedIn posts right from ChatGPT and Claude with [LiGo](https://ligo.ertiqah.com/).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137479"
+  },
+  {
+    "name": "Microsoft Dataverse",
+    "url": "https://go.microsoft.com/fwlink/?linkid=2320176",
+    "description": "** - Chat over your business data using NL - Discover tables, run queries, retrieve data, insert or update records, and execute custom prompts grounded in business knowledge and context.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137611"
+  },
+  {
+    "name": "Quickchat AI",
+    "url": "https://github.com/incentivai/quickchat-ai-mcp",
+    "description": "** - Launch your conversational [Quickchat AI](https://quickchat.ai) agent as an MCP to give AI apps real-time access to its Knowledge Base and conversational capabilities",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138176"
+  },
+  {
+    "name": "Rember",
+    "url": "https://github.com/rember/rember-mcp",
+    "description": "** - Create spaced repetition flashcards in [Rember](https://rember.com) to remember anything you learn in your chats",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138242"
+  },
+  {
+    "name": "Thena",
+    "url": "https://mcp.thena.ai",
+    "description": "** - Thena's MCP server for enabling users and AI agents to interact with Thena's services and manage customers across different channels such as Slack, Email, Web, Discord etc.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138543"
+  },
+  {
+    "name": "Twilio",
+    "url": "https://github.com/twilio-labs/mcp",
+    "description": "** - Interact with [Twilio](https://www.twilio.com/en-us) APIs to send SMS messages, manage phone numbers, configure your account, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138629"
+  },
+  {
+    "name": "Zine",
+    "url": "https://www.zine.ai",
+    "description": "** - Your memory, everywhere AI goes. Think iPhoto for your knowledge - upload and curate. Like ChatGPT but portable - context that travels with you.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138894"
+  },
+  {
+    "name": "Any Chat Completions",
+    "url": "https://github.com/pyroprompts/any-chat-completions-mcp",
+    "description": "** - Interact with any OpenAI SDK Compatible Chat Completions API like OpenAI, Perplexity, Groq, xAI and many more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139063"
+  },
+  {
+    "name": "Archestra.AI",
+    "url": "https://github.com/archestra-ai/archestra",
+    "description": "** - Open-source enterprise-ready MCP gateway, MCP registry, MCP orchestrator, MCP credentials management, LLM cost management and chat platform.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139112"
+  },
+  {
+    "name": "ChatSum",
+    "url": "https://github.com/mcpso/mcp-server-chatsum",
+    "description": "** - Query and Summarize chat messages with LLM. by [mcpso](https://mcp.so)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139355"
+  },
+  {
+    "name": "ClaudePost",
+    "url": "https://github.com/ZilongXue/claude-post",
+    "description": "** - ClaudePost enables seamless email management for Gmail, offering secure features like email search, reading, and sending.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139395"
+  },
+  {
+    "name": "CRASH",
+    "url": "https://github.com/nikkoxgonzales/crash-mcp",
+    "description": "** - MCP server for structured, iterative reasoning and thinking with flexible validation, confidence tracking, revision mechanisms, and branching support.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139503"
+  },
+  {
+    "name": "Discord",
+    "url": "https://github.com/v-3/discordmcp",
+    "description": "** - An MCP server to connect to Discord guilds through a bot and read and write messages in channels",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139728"
+  },
+  {
+    "name": "Discord",
+    "url": "https://github.com/SaseQ/discord-mcp",
+    "description": "** - An MCP server, which connects to Discord through a bot, and provides comprehensive integration with Discord.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139732"
+  },
+  {
+    "name": "Discord",
+    "url": "https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/discord",
+    "description": "** - For Discord API integration by Klavis AI",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139737"
+  },
+  {
+    "name": "eechat",
+    "url": "https://github.com/Lucassssss/eechat",
+    "description": "** - An open-source, cross-platform desktop application that seamlessly connects with MCP servers, across Linux, macOS, and Windows.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139840"
+  },
+  {
+    "name": "Email SMTP",
+    "url": "https://github.com/egyptianego17/email-mcp-server",
+    "description": "** - A simple MCP server that lets your AI agent send emails and attach files through SMTP.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139856"
+  },
+  {
+    "name": "Fastmail MCP",
+    "url": "https://github.com/MadLlama25/fastmail-mcp",
+    "description": "** - Access Fastmail via JMAP: list/search emails, send and move mail, handle attachments/threads, plus contacts and calendar tools.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139994"
+  },
+  {
+    "name": "Glean",
+    "url": "https://github.com/longyi1207/glean-mcp-server",
+    "description": "** - A server that uses Glean API to search and chat.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140205"
+  },
+  {
+    "name": "Gmail MCP",
+    "url": "https://github.com/gangradeamitesh/mcp-google-email",
+    "description": "** - A Gmail service implementation using MCP (Model Context Protocol) that provides functionality for sending, receiving, and managing emails through Gmail's API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140220"
+  },
+  {
+    "name": "HubSpot",
+    "url": "https://github.com/buryhuang/mcp-hubspot",
+    "description": "** - HubSpot CRM integration for managing contacts and companies. Create and retrieve CRM data directly through Claude chat.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140394"
+  },
+  {
+    "name": "interactive-mcp",
+    "url": "https://github.com/ttommyth/interactive-mcp",
+    "description": "** - Enables interactive LLM workflows by adding local user prompts and chat capabilities directly into the MCP loop.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140471"
+  },
+  {
+    "name": "joinly",
+    "url": "https://github.com/joinly-ai/joinly",
+    "description": "** - MCP server to interact with browser-based meeting platforms (Zoom, Teams, Google Meet). Enables AI agents to send bots to online meetings, gather live transcripts, speak text, and send messages in the meeting chat.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140528"
+  },
+  {
+    "name": "Lspace",
+    "url": "https://github.com/Lspace-io/lspace-server",
+    "description": "** - Turn scattered ChatGPT/Claude/Cursor conversations into persistent, searchable knowledge.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140897"
+  },
+  {
+    "name": "MailNet",
+    "url": "https://github.com/Astroa7m/MailNet-MCP-Server",
+    "description": "** - Unified Gmail + Outlook MCP server with agentic orchestration, automatic token refresh, standardized base class for new providers, and dedicated email settings endpoints for tone, signature, and thread-aware replies.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140945"
+  },
+  {
+    "name": "Notion",
+    "url": "https://github.com/v-3/notion-server",
+    "description": "** (by v-3) - Notion MCP integration. Search, Read, Update, and Create pages through Claude chat.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141700"
+  },
+  {
+    "name": "Resend",
+    "url": "https://github.com/Klavis-AI/klavis/tree/main/mcp_servers/resend",
+    "description": "** - Send email using Resend services",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142510"
+  },
+  {
+    "name": "SendGrid",
+    "url": "https://github.com/recepyavuz0/sendgrid-mcp-server",
+    "description": "** - An MCP server to integrate with SendGrid's API, enabling AI assistants (like Claude, ChatGPT, etc.) to send emails, manage templates, and track email statistics.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142689"
+  },
+  {
+    "name": "Slack",
+    "url": "https://github.com/korotovsky/slack-mcp-server",
+    "description": "** - The most powerful MCP server for Slack Workspaces. This integration supports both Stdio and SSE transports, proxy settings and does not require any permissions or bots being created or approved by Workspace admins \ud83d\ude0f.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142777"
+  },
+  {
+    "name": "Telegram",
+    "url": "https://github.com/chigwell/telegram-mcp",
+    "description": "** - An MCP server that provides paginated chat reading, message retrieval, and message sending capabilities for Telegram through Telethon integration.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143096"
+  },
+  {
+    "name": "Todos",
+    "url": "https://github.com/tomelliot/todos-mcp",
+    "description": "** - A practical todo list manager to use with your favourite chatbot.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143285"
+  },
+  {
+    "name": "Tyk API Management",
+    "url": "https://github.com/TykTechnologies/tyk-dashboard-mcp",
+    "description": "** - Chat with all of your organization's managed APIs and perform other API lifecycle operations, managing tokens, users, analytics, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143373"
+  },
+  {
+    "name": "X (Twitter)",
+    "url": "https://github.com/vidhupv/x-mcp",
+    "description": "** (by vidhupv) - Create, manage and publish X/Twitter posts directly through Claude chat.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143724"
+  },
+  {
+    "name": "Klavis AI",
+    "url": "https://www.klavis.ai",
+    "description": "** - Open Source MCP Infra. Hosted MCP servers and MCP clients on Slack and Discord.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.144177"
+  },
+  {
+    "name": "MCPHub",
+    "url": "https://www.mcphub.com",
+    "description": "** - Website to list high quality MCP servers and reviews by real users. Also provide online chatbot for popular LLM models with MCP server support.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.144255"
+  },
+  {
+    "name": "Mailtrap",
+    "url": "https://github.com/railsware/mailtrap-mcp",
+    "description": "** - Integrates with Mailtrap Email API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390474"
+  },
+  {
+    "name": "Postman",
+    "url": "https://github.com/postmanlabs/postman-mcp-server",
+    "description": "** - Postman\u2019s remote MCP server connects AI agents, assistants, and chatbots directly to your APIs on Postman.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390623"
+  },
+  {
+    "name": "Scrapeless",
+    "url": "https://github.com/scrapeless-ai/scrapeless-mcp-server",
+    "description": "** - Integrate real-time [Scrapeless](https://www.scrapeless.com/en) Google SERP(Google Search, Google Flight, Google Map, Google Jobs....) results into your LLM applications. This server enables dynamic context retrieval for AI workflows, chatbots, and research tools.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390694"
+  },
+  {
+    "name": "VpunaAiSearch",
+    "url": "https://github.com/vpuna/vpuna-ai-search",
+    "description": "** - Connect to [Vpuna AI Search Service](https://aisearch.vpuna.com), a developer first platform for semantic search, summarization, and contextual chat. Each project dynamically exposes its own Remote HTTP MCP server, enabling real-time context injection from structured and unstructured data.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390854"
+  },
+  {
+    "name": "Email Send MCP",
+    "url": "https://github.com/YUHAI0/email-send-mcp",
+    "description": "** - A fixed one from above one. More user-friendly.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391147"
+  },
+  {
+    "name": "Multi Chat MCP Server (Google Chat)",
+    "url": "https://github.com/siva010928/multi-chat-mcp-server",
+    "description": "** - Connect AI assistants like Cursor to Google Chat and beyond \u2014 enabling smart, extensible collaboration across chat platforms.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391539"
+  },
+  {
+    "name": "Repo Map",
+    "url": "https://github.com.mcas.ms/pdavis68/RepoMapper",
+    "description": "** -\ud83d\udc27 \ud83e\ude9f \ud83c\udf4e - An MCP server (and command-line tool) to provide a dynamic map of chat-related files from the repository with their function prototypes and related files in order of relevance. Based on the \"Repo Map\" functionality in Aider.chat",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391688"
+  },
+  {
+    "name": "Reminder",
+    "url": "https://github.com/arifszn/reminder-mcp",
+    "description": "** - MCP server for scheduling and triggering reminders via Slack or Telegram.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391694"
+  },
+  {
+    "name": "Wassenger",
+    "url": "https://github.com/wassengerhq/mcp-wassenger",
+    "description": "** - [Wassenger](https://wassenger.com) MCP server to chat, send messages and automate WhatsApp from any AI model client (free trial available).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391893"
+  },
+  {
+    "name": "MCP-Chatbot",
+    "url": "https://github.com/3choff/mcp-chatbot",
+    "description": "** A simple yet powerful \u2b50 CLI chatbot that integrates tool servers with any OpenAI-compatible LLM API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391996"
+  },
+  {
+    "name": "hashgraph-online/hashnet-mcp-js",
+    "url": "https://github.com/hashgraph-online/hashnet-mcp-js",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - MCP server for the Registry Broker. Discover, register, and chat with AI agents on the Hashgraph network.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562387"
+  },
+  {
+    "name": "sonnyflylock/voxie-ai-directory-mcp",
+    "url": "https://github.com/sonnyflylock/voxie-ai-directory-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - AI Phone Number Directory providing access to AI services via webchat. Query Voxie AI personas and third-party services like ChatGPT, with instant webchat URLs for free interactions.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562450"
+  },
+  {
+    "name": "cafferychen777/ChatSpatial",
+    "url": "https://github.com/cafferychen777/ChatSpatial",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - MCP server for spatial transcriptomics analysis with 60+ integrated methods covering cell annotation, deconvolution, spatial statistics, and visualization.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562611"
+  },
+  {
+    "name": "agentmail-toolkit/mcp",
+    "url": "https://github.com/agentmail-to/agentmail-toolkit/tree/main/mcp",
+    "description": "\ud83d\udc0d \ud83d\udcac - An MCP server to create inboxes on the fly to send, receive, and take actions on email. We aren't AI agents for email, but email for AI Agents.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563295"
+  },
+  {
+    "name": "jtalk22/slack-mcp-server",
+    "url": "https://github.com/jtalk22/slack-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Your complete Slack context for Claude\u2014DMs, channels, threads, search. No OAuth apps, no admin approval. `--setup` and done, 11 tools, auto-refresh.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563383"
+  },
+  {
+    "name": "khan2a/telephony-mcp-server",
+    "url": "https://github.com/khan2a/telephony-mcp-server",
+    "description": "\ud83d\udc0d \ud83d\udcac - MCP Telephony server for automating voice calls with Speech-to-Text and Speech Recognition to summarize call conversations. Send and receive SMS, detect voicemail, and integrate with Vonage APIs for advanced telephony workflows.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563392"
+  },
+  {
+    "name": "OverQuotaAI/chatterboxio-mcp-server",
+    "url": "https://github.com/OverQuotaAI/chatterboxio-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - MCP server implementation for ChatterBox.io, enabling AI agents to send bots to online meetings (Zoom, Google Meet) and obtain transcripts and recordings.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563408"
+  },
+  {
+    "name": "sawa-zen/vrchat-mcp",
+    "url": "https://github.com/sawa-zen/vrchat-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 This is an MCP server for interacting with the VRChat API. You can retrieve information about friends, worlds, avatars, and more in VRChat.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563420"
+  },
+  {
+    "name": "wyattjoh/jmap-mcp",
+    "url": "https://github.com/wyattjoh/jmap-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - A Model Context Protocol (MCP) server that provides tools for interacting with JMAP (JSON Meta Application Protocol) email servers. Built with Deno and using the jmap-jam client library.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563442"
+  },
+  {
+    "name": "weaviate/mcp-server-weaviate",
+    "url": "https://github.com/weaviate/mcp-server-weaviate",
+    "description": "\ud83d\udc0d \ud83d\udcc7 \u2601\ufe0f - An MCP Server to connect to your Weaviate collections as a knowledge base as well as using Weaviate as a chat memory store.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563897"
+  },
+  {
+    "name": "ukkit/memcord",
+    "url": "https://github.com/ukkit/memcord",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83d\udc27 \ud83c\udf4e - A MCP server that keeps your chat history organized and searchable\u2014with AI-powered summaries, secure memory, and full control.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564769"
+  },
+  {
+    "name": "exoticknight/mcp-file-merger",
+    "url": "https://github.com/exoticknight/mcp-file-merger",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 - File merger tool, suitable for AI chat length limits.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565073"
+  },
+  {
+    "name": "bitbonsai/mcp-obsidian",
+    "url": "https://github.com/bitbonsai/mcp-obsidian",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Universal AI bridge for Obsidian vaults using MCP. Provides safe read/write access to notes with 11 comprehensive methods for vault operations including search, batch operations, tag management, and frontmatter handling. Works with Claude, ChatGPT, and any MCP-compatible AI assistant.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565782"
+  },
+  {
+    "name": "chatmcp/mcp-server-chatsum",
+    "url": "https://github.com/chatmcp/mcp-server-chatsum",
+    "description": "Query and summarize your chat messages with AI prompts.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565792"
+  },
+  {
+    "name": "tomba-io/tomba-mcp-server",
+    "url": "https://github.com/tomba-io/tomba-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Email discovery, verification, and enrichment tools. Find email addresses, verify deliverability, enrich contact data, discover authors and LinkedIn profiles, validate phone numbers, and analyze technology stacks.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566309"
+  },
+  {
+    "name": "amidabuddha/unichat-mcp-server",
+    "url": "https://github.com/amidabuddha/unichat-mcp-server",
+    "description": "\ud83d\udc0d/\ud83d\udcc7 \u2601\ufe0f - Send requests to OpenAI, MistralAI, Anthropic, xAI, Google AI or DeepSeek using MCP protocol via tool or predefined prompts. Vendor API key required",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567722"
+  },
+  {
+    "name": "billster45/mcp-chatgpt-responses",
+    "url": "https://github.com/billster45/mcp-chatgpt-responses",
+    "description": "\ud83d\udc0d \u2601\ufe0f - MCP server for Claude to talk to ChatGPT and use its web search capability.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567779"
+  },
+  {
+    "name": "caol64/wenyan-mcp",
+    "url": "https://github.com/caol64/wenyan-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Wenyan MCP Server, which lets AI automatically format Markdown articles and publish them to WeChat GZH.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567804"
+  },
+  {
+    "name": "wishfinity/wishfinity-mcp-plusw",
+    "url": "https://github.com/wishfinity/wishfinity-mcp-plusw",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 - Universal wishlist for AI shopping experiences. Save any product URL from any store to a wishlist. Works with Claude, ChatGPT, LangChain, n8n, and any MCP client.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568315"
+  }
+]

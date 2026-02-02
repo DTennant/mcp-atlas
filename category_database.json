@@ -1,0 +1,1612 @@
+[
+  {
+    "name": "PostgreSQL",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres",
+    "description": "** - Read-only database access with schema inspection.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136105"
+  },
+  {
+    "name": "Redis",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/redis",
+    "description": "** - Interact with Redis key-value stores.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136115"
+  },
+  {
+    "name": "SQLite",
+    "url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite",
+    "description": "** - Database interaction and business intelligence capabilities.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136130"
+  },
+  {
+    "name": "Aiven",
+    "url": "https://github.com/Aiven-Open/mcp-aiven",
+    "description": "** - Navigate your [Aiven projects](https://go.aiven.io/mcp-server) and interact with the PostgreSQL\u00ae, Apache Kafka\u00ae, ClickHouse\u00ae and OpenSearch\u00ae services",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136188"
+  },
+  {
+    "name": "Alibaba Cloud AnalyticDB for MySQL",
+    "url": "https://github.com/aliyun/alibabacloud-adb-mysql-mcp-server",
+    "description": "** - Connect to an [AnalyticDB for MySQL](https://www.alibabacloud.com/en/product/analyticdb-for-mysql) cluster for getting database or table metadata, querying and analyzing data. It will be supported to add the OpenAPI for cluster operation in the future.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136224"
+  },
+  {
+    "name": "Alibaba Cloud AnalyticDB for PostgreSQL",
+    "url": "https://github.com/aliyun/alibabacloud-adbpg-mcp-server",
+    "description": "** - An MCP server to connect to [AnalyticDB for PostgreSQL](https://github.com/aliyun/alibabacloud-adbpg-mcp-server) instances, query and analyze data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136229"
+  },
+  {
+    "name": "Apache IoTDB",
+    "url": "https://github.com/apache/iotdb-mcp-server",
+    "description": "** - MCP Server for [Apache IoTDB](https://github.com/apache/iotdb) database and its tools",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136314"
+  },
+  {
+    "name": "Apache Pinot",
+    "url": "https://github.com/startreedata/mcp-pinot",
+    "description": "** \u2013 MCP server for running real - time analytics queries on Apache Pinot, an open-source OLAP database built for high-throughput, low-latency powering real-time applications.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136324"
+  },
+  {
+    "name": "Astra DB",
+    "url": "https://github.com/datastax/astra-db-mcp",
+    "description": "** - Comprehensive tools for managing collections and documents in a [DataStax Astra DB](https://www.datastax.com/products/datastax-astra) NoSQL database with a full range of operations such as create, update, delete, find, and associated bulk actions.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136396"
+  },
+  {
+    "name": "Azure",
+    "url": "https://github.com/microsoft/mcp/tree/main/servers/Azure.Mcp.Server",
+    "description": "** - The Azure MCP Server gives MCP Clients access to key Azure services and tools like Azure Storage, Cosmos DB, the Azure CLI, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136458"
+  },
+  {
+    "name": "Baserow",
+    "url": "https://gitlab.com/baserow/baserow/-/tree/develop/backend/src/baserow/api/mcp",
+    "description": "** - Query data from Baserow self-hosted or SaaS databases using MCP integration.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136486"
+  },
+  {
+    "name": "Chroma",
+    "url": "https://github.com/chroma-core/chroma-mcp",
+    "description": "** - Embeddings, vector search, document storage, and full-text search with the open-source AI application database",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136714"
+  },
+  {
+    "name": "CloudBase",
+    "url": "https://github.com/TencentCloudBase/CloudBase-AI-ToolKit",
+    "description": "** - One-stop backend services for WeChat Mini-Programs and full-stack apps with serverless cloud functions and databases by [Tencent CloudBase](https://tcb.cloud.tencent.com/)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136753"
+  },
+  {
+    "name": "CloudBees CI",
+    "url": "https://docs.cloudbees.com/docs/cloudbees-ci-mcp-router/latest/",
+    "description": "** - Enable AI access to your [CloudBees CI](https://www.cloudbees.com/capabilities/continuous-integration) cluster, the Enterprise-grade Jenkins\u00ae-based solution.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136759"
+  },
+  {
+    "name": "CloudBees Unify",
+    "url": "https://docs.cloudbees.com/docs/cloudbees-unify-mcp-server/latest/install/mcp-server",
+    "description": "** - Enable AI access to your [CloudBees Unify](https://www.cloudbees.com/unify) environment.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136763"
+  },
+  {
+    "name": "Cloudbet",
+    "url": "https://github.com/cloudbet/sports-mcp-server",
+    "description": "** - Structured sports and esports data via Cloudbet API: fixtures, live odds, stake limits, and markets.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136766"
+  },
+  {
+    "name": "DataHub",
+    "url": "https://github.com/acryldata/mcp-server-datahub",
+    "description": "** - Search your data assets, traverse data lineage, write SQL queries, and more using [DataHub](https://datahub.com/) metadata.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136931"
+  },
+  {
+    "name": "Daytona",
+    "url": "https://github.com/daytonaio/daytona/tree/main/apps/cli/mcp",
+    "description": "** - Fast and secure execution of your AI generated code with [Daytona](https://daytona.io) sandboxes",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136945"
+  },
+  {
+    "name": "Dolt",
+    "url": "https://github.com/dolthub/dolt-mcp",
+    "description": "** - The official MCP server for version-controlled [Dolt](https://doltdb.com/) databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136998"
+  },
+  {
+    "name": "Dot (GetDot.ai)",
+    "url": "https://docs.getdot.ai/dot/integrations/mcp",
+    "description": "** - Fetch, analyze or visualize data from your favorite database or data warehouse (Snowflake, BigQuery, Redshift, Databricks, Clickhouse, ...) with [Dot](https://getdot.ai), your AI Data Analyst. This remote MCP server is a one-click integration for user that have setup Dot.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137002"
+  },
+  {
+    "name": "E2B",
+    "url": "https://github.com/e2b-dev/mcp-server",
+    "description": "** - Run code in secure sandboxes hosted by [E2B](https://e2b.dev)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137019"
+  },
+  {
+    "name": "FalkorDB",
+    "url": "https://github.com/FalkorDB/FalkorDB-MCPServer",
+    "description": "** - FalkorDB graph database server get schema and read/write-cypher [FalkorDB](https://www.falkordb.com)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137068"
+  },
+  {
+    "name": "Fireproof",
+    "url": "https://github.com/fireproof-storage/mcp-database-server",
+    "description": "** - Immutable ledger database with live synchronization",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137095"
+  },
+  {
+    "name": "ForeverVM",
+    "url": "https://github.com/jamsocket/forevervm/tree/main/javascript/mcp-server",
+    "description": "** - Run Python in a code sandbox.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137109"
+  },
+  {
+    "name": "GibsonAI",
+    "url": "https://github.com/GibsonAI/mcp",
+    "description": "** - AI-Powered Cloud databases: Build, migrate, and deploy database instances with AI",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137116"
+  },
+  {
+    "name": "GreptimeDB",
+    "url": "https://github.com/GreptimeTeam/greptimedb-mcp-server",
+    "description": "** - Provides AI assistants with a secure and structured way to explore and analyze data in [GreptimeDB](https://github.com/GreptimeTeam/greptimedb).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137199"
+  },
+  {
+    "name": "Heroku",
+    "url": "https://github.com/heroku/heroku-mcp-server",
+    "description": "** - Interact with the Heroku Platform through LLM-driven tools for managing apps, add-ons, dynos, databases, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137225"
+  },
+  {
+    "name": "KurrentDB",
+    "url": "https://github.com/kurrent-io/mcp-server",
+    "description": "** - This is a simple MCP server to help you explore data and prototype projections faster on top of KurrentDB.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137408"
+  },
+  {
+    "name": "Kuzu",
+    "url": "https://github.com/kuzudb/kuzu-mcp-server",
+    "description": "** - This server enables LLMs to inspect database schemas and execute queries on the provided Kuzu graph database. See [blog](https://blog.kuzudb.com/post/2025-03-23-kuzu-mcp-server/)) for a debugging use case.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137412"
+  },
+  {
+    "name": "KWDB",
+    "url": "https://github.com/KWDB/kwdb-mcp-server",
+    "description": "** - Reading, writing, querying, modifying data, and performing DDL operations with data in your KWDB Database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137415"
+  },
+  {
+    "name": "MariaDB",
+    "url": "https://github.com/mariadb/mcp",
+    "description": "** - A standard interface for managing and querying MariaDB databases, supporting both standard SQL operations and advanced vector/embedding-based search.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137538"
+  },
+  {
+    "name": "MCP Toolbox for Databases",
+    "url": "https://github.com/googleapis/genai-toolbox",
+    "description": "** - Open source MCP server specializing in easy, fast, and secure tools for Databases. Supports  AlloyDB, BigQuery, Bigtable, Cloud SQL, Dgraph, Looker, MySQL, Neo4j, Postgres, Spanner, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137565"
+  },
+  {
+    "name": "Memgraph",
+    "url": "https://github.com/memgraph/ai-toolkit/tree/main/integrations/mcp-memgraph",
+    "description": "** - Query your data in [Memgraph](https://memgraph.com/) graph database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137580"
+  },
+  {
+    "name": "Milvus",
+    "url": "https://github.com/zilliztech/mcp-server-milvus",
+    "description": "** - Search, Query and interact with data in your Milvus Vector Database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137628"
+  },
+  {
+    "name": "MongoDB",
+    "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+    "description": "** - Both MongoDB Community Server and MongoDB Atlas are supported.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137667"
+  },
+  {
+    "name": "MotherDuck",
+    "url": "https://github.com/motherduckdb/mcp-server-motherduck",
+    "description": "** - Query and analyze data with MotherDuck and local DuckDB",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137677"
+  },
+  {
+    "name": "Neo4j",
+    "url": "https://github.com/neo4j-contrib/mcp-neo4j/",
+    "description": "** - Neo4j graph database server (schema + read/write-cypher) and separate graph database backed memory",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137697"
+  },
+  {
+    "name": "Neon",
+    "url": "https://github.com/neondatabase/mcp-server-neon",
+    "description": "** - Interact with the Neon serverless Postgres platform",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137709"
+  },
+  {
+    "name": "Nile",
+    "url": "https://github.com/niledatabase/nile-mcp-server",
+    "description": "** - An MCP server that talks to Nile - Postgres re-engineered for B2B apps. Manage and query databases, tenants, users, auth using LLMs",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137729"
+  },
+  {
+    "name": "OceanBase",
+    "url": "https://github.com/oceanbase/mcp-oceanbase",
+    "description": "** - MCP Server for OceanBase database and its tools",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137758"
+  },
+  {
+    "name": "Oracle",
+    "url": "https://docs.oracle.com/en/database/oracle/sql-developer-command-line/25.2/sqcug/starting-and-managing-sqlcl-mcp-server.html#GUID-5F916B5D-8670-42BD-9F8B-D3D2424EC47E",
+    "description": "** - Official [Oracle Database: SQLcl ](https://www.oracle.com/database/sqldeveloper/technologies/sqlcl/download/) MCP server enabling all access to any Oracle Database via native MCP support directly in SQLcl.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137839"
+  },
+  {
+    "name": "Prisma",
+    "url": "https://www.prisma.io/docs/postgres/integrations/mcp-server",
+    "description": "** - Create and manage Prisma Postgres databases",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138081"
+  },
+  {
+    "name": "Redis",
+    "url": "https://github.com/redis/mcp-redis/",
+    "description": "** - The Redis official MCP Server offers an interface to manage and search data in Redis.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138216"
+  },
+  {
+    "name": "Redis Cloud API",
+    "url": "https://github.com/redis/mcp-redis-cloud/",
+    "description": "** - The Redis Cloud API MCP Server allows you to manage your Redis Cloud resources using natural language.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138222"
+  },
+  {
+    "name": "Render",
+    "url": "https://render.com/docs/mcp-server",
+    "description": "** - The official Render MCP server: spin up new services, run queries against your databases, and debug rapidly with direct access to service metrics and logs.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138247"
+  },
+  {
+    "name": "SingleStore",
+    "url": "https://github.com/singlestore-labs/mcp-server-singlestore",
+    "description": "** - Interact with the SingleStore database platform",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138386"
+  },
+  {
+    "name": "SQL Server",
+    "url": "https://github.com/Azure-Samples/SQL-AI-samples/tree/main/MssqlMcp",
+    "description": "** - Official Microsoft SQL Server MCP<sup>[1](https://devblogs.microsoft.com/azure-sql/introducing-mssql-mcp-server/)</sup>",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138416"
+  },
+  {
+    "name": "TiDB",
+    "url": "https://github.com/pingcap/pytidb",
+    "description": "** - MCP Server to interact with TiDB database platform.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138577"
+  },
+  {
+    "name": "Upstash",
+    "url": "https://github.com/upstash/mcp-server",
+    "description": "** - Manage Redis databases and run Redis commands on [Upstash](https://upstash.com/) with natural language.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138674"
+  },
+  {
+    "name": "VideoDB Director",
+    "url": "https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol",
+    "description": "** - Create AI-powered video workflows including automatic editing, content moderation, voice cloning, highlight generation, and searchable video moments\u2014all accessible via simple APIs and intuitive chat-based interfaces.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138757"
+  },
+  {
+    "name": "YDB",
+    "url": "https://github.com/ydb-platform/ydb-mcp",
+    "description": "** - Query [YDB](https://ydb.tech/) databases",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138854"
+  },
+  {
+    "name": "YepCode",
+    "url": "https://github.com/yepcode/mcp-server-js",
+    "description": "** - Run code in a secure, scalable sandbox environment with full support for dependencies, secrets, logs, and access to APIs or databases. Powered by [YepCode](https://yepcode.io)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138866"
+  },
+  {
+    "name": "YugabyteDB",
+    "url": "https://github.com/yugabyte/yugabytedb-mcp-server",
+    "description": "** -  MCP Server to interact with your [YugabyteDB](https://www.yugabyte.com/) database",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138871"
+  },
+  {
+    "name": "AgentMode",
+    "url": "https://www.agentmode.app",
+    "description": "** - Connect to dozens of databases, data warehouses, Github & more, from a single MCP server.  Run the Docker image locally, in the cloud, or on-premise.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139001"
+  },
+  {
+    "name": "Airtable",
+    "url": "https://github.com/domdomegg/airtable-mcp-server",
+    "description": "** - Read and write access to [Airtable](https://airtable.com/) databases, with schema inspection.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139031"
+  },
+  {
+    "name": "Aranet4",
+    "url": "https://github.com/diegobit/aranet4-mcp-server",
+    "description": "** - MCP Server to manage your Aranet4 CO2 sensor. Fetch data and store in a local SQLite. Ask questions about historical data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139097"
+  },
+  {
+    "name": "ArangoDB",
+    "url": "https://github.com/ravenwits/mcp-server-arangodb",
+    "description": "** - MCP Server that provides database interaction capabilities through [ArangoDB](https://arangodb.com/).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139101"
+  },
+  {
+    "name": "ArangoDB Graph",
+    "url": "https://github.com/PCfVW/mcp-arangodb-async",
+    "description": "** - Async-first Python architecture, wrapping the official [python-arango driver](https://github.com/arangodb/python-arango) with graph management capabilities, content conversion utilities (JSON, Markdown, YAML and Table), backup/restore functionality, and graph analytics capabilities; the 33 MCP tools use strict [Pydantic](https://github.com/pydantic/pydantic) validation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139107"
+  },
+  {
+    "name": "AWS Athena",
+    "url": "https://github.com/lishenxydlgzs/aws-athena-mcp",
+    "description": "** - An MCP server for AWS Athena to run SQL queries on Glue Catalog.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139160"
+  },
+  {
+    "name": "Azure ADX",
+    "url": "https://github.com/pab1it0/adx-mcp-server",
+    "description": "** - Query and analyze Azure Data Explorer databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139186"
+  },
+  {
+    "name": "BigQuery",
+    "url": "https://github.com/LucasHild/mcp-server-bigquery",
+    "description": "** (by LucasHild) - This server enables LLMs to inspect database schemas and execute queries on BigQuery.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139231"
+  },
+  {
+    "name": "BigQuery",
+    "url": "https://github.com/ergut/mcp-bigquery-server",
+    "description": "** (by ergut) - Server implementation for Google BigQuery integration that enables direct BigQuery database access and querying capabilities",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139234"
+  },
+  {
+    "name": "Catalysis Hub",
+    "url": "https://github.com/QuentinCody/catalysishub-mcp-server",
+    "description": "** - Unofficial MCP server for searching and retrieving scientific data from the Catalysis Hub database, providing access to computational catalysis research and surface reaction data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139341"
+  },
+  {
+    "name": "Chessagine-mcp",
+    "url": "https://github.com/jalpp/chessagine-mcp",
+    "description": "** - A chess MCP server that integrates Stockfish engine evaluation, positional theme analysis, Lichess opening databases, and chess knowledgebase.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139364"
+  },
+  {
+    "name": "Chroma",
+    "url": "https://github.com/privetin/chroma",
+    "description": "** - Vector database server for semantic document search and metadata filtering, built on Chroma",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139373"
+  },
+  {
+    "name": "CIViC",
+    "url": "https://github.com/QuentinCody/civic-mcp-server",
+    "description": "** - MCP server for the Clinical Interpretation of Variants in Cancer (CIViC) database, providing access to clinical variant interpretations and genomic evidence for cancer research.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139385"
+  },
+  {
+    "name": "CockroachDB",
+    "url": "https://github.com/amineelkouhen/mcp-cockroachdb",
+    "description": "** - MCP server enabling AI agents and LLMs to manage, monitor, and query **[CockroachDB](https://www.cockroachlabs.com/)** using natural language.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139413"
+  },
+  {
+    "name": "CockroachDB MCP Server",
+    "url": "https://github.com/viragtripathi/cockroachdb-mcp-server",
+    "description": "** \u2013 Full - featured MCP implementation built with FastAPI and CockroachDB. Supports schema bootstrapping, JSONB storage, LLM-ready CLI, and optional `/debug` endpoints.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139419"
+  },
+  {
+    "name": "code-sandbox-mcp",
+    "url": "https://github.com/Automata-Labs-team/code-sandbox-mcp",
+    "description": "** - An MCP server to create secure code sandbox environment for executing code within Docker containers.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139441"
+  },
+  {
+    "name": "context-portal",
+    "url": "https://github.com/GreatScottyMac/context-portal",
+    "description": "** - Context Portal (ConPort) is a memory bank database system that effectively builds a project-specific knowledge graph, capturing entities like decisions, progress, and architecture, along with their relationships. This serves as a powerful backend for Retrieval Augmented Generation (RAG), enabling AI assistants to access precise, up-to-date project information.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139496"
+  },
+  {
+    "name": "Databricks",
+    "url": "https://github.com/JordiNeil/mcp-databricks-server",
+    "description": "** - Allows LLMs to run SQL queries, list and get details of jobs executions in a Databricks account.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139577"
+  },
+  {
+    "name": "Databricks Genie",
+    "url": "https://github.com/yashshingvi/databricks-genie-MCP",
+    "description": "** - A server that connects to the Databricks Genie, allowing LLMs to ask natural language questions, run SQL queries, and interact with Databricks conversational agents.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139580"
+  },
+  {
+    "name": "Databricks Smart SQL",
+    "url": "https://github.com/RafaelCartenet/mcp-databricks-server",
+    "description": "** - Leveraging Databricks Unity Catalog metadata, perform smart efficient SQL queries to solve Ad-hoc queries and explore data.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139584"
+  },
+  {
+    "name": "DBHub",
+    "url": "https://github.com/bytebase/dbhub/",
+    "description": "** - Universal database MCP server connecting to MySQL, MariaDB, PostgreSQL, and SQL Server.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139611"
+  },
+  {
+    "name": "DevDb",
+    "url": "https://github.com/damms005/devdb-vscode?tab=readme-ov-file#mcp-configuration",
+    "description": "** - An MCP server that runs right inside the IDE, for connecting to MySQL, Postgres, SQLite, and MSSQL databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139690"
+  },
+  {
+    "name": "DGIdb",
+    "url": "https://github.com/QuentinCody/dgidb-mcp-server",
+    "description": "** - MCP server for the Drug Gene Interaction Database (DGIdb), providing access to drug-gene interaction data, druggable genome information, and pharmacogenomics research.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139711"
+  },
+  {
+    "name": "DPLP",
+    "url": "https://github.com/szeider/mcp-dblp",
+    "description": "**  - Searches the [DBLP](https://dblp.org) computer science bibliography database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139782"
+  },
+  {
+    "name": "DynamoDB-Toolbox",
+    "url": "https://www.dynamodbtoolbox.com/docs/databases/actions/mcp-toolkit",
+    "description": "** - Leverages your Schemas and Access Patterns to interact with your [DynamoDB](https://aws.amazon.com/dynamodb) Database using natural language.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139795"
+  },
+  {
+    "name": "Entrez",
+    "url": "https://github.com/QuentinCody/entrez-mcp-server",
+    "description": "** - Unofficial MCP server for NCBI Entrez databases, providing access to PubMed articles, gene information, protein data, and other biomedical research resources through NCBI's E-utilities API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139863"
+  },
+  {
+    "name": "Fabi",
+    "url": "https://docs.fabi.ai/advanced_features_and_dev_tools/mcp_server",
+    "description": "** - MCP server that exposes [Fabi](https://app.fabi.ai/) analyst agent to turn natural-language prompts into insights: navigating connected data, generating safe SQL/Python, running queries, and saving results into dashboards.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139897"
+  },
+  {
+    "name": "GDB",
+    "url": "https://github.com/pansila/mcp_server_gdb",
+    "description": "** - A GDB/MI protocol server based on the MCP protocol, providing remote application debugging capabilities with AI assistants.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140122"
+  },
+  {
+    "name": "Gralio SaaS Database",
+    "url": "https://github.com/tymonTe/gralio-mcp",
+    "description": "** - Find and compare SaaS products, including data from G2 reviews, Trustpilot, Crunchbase, Linkedin, pricing, features and more, using [Gralio MCP](https://gralio.ai/mcp) server",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140320"
+  },
+  {
+    "name": "Human-In-the-Loop",
+    "url": "https://github.com/GongRzhe/Human-In-the-Loop-MCP-Server",
+    "description": "** - A powerful MCP Server that enables AI assistants like Claude to interact with humans through intuitive GUI dialogs. This server bridges the gap between automated AI processes and human decision-making by providing real-time user input tools, choices, confirmations, and feedback mechanisms.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140404"
+  },
+  {
+    "name": "Human-use",
+    "url": "https://github.com/RapidataAI/human-use",
+    "description": "** - Instant human feedback through an MCP, have your AI interact with humans around the world. Powered by [Rapidata](https://www.rapidata.ai/)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140407"
+  },
+  {
+    "name": "InfluxDB",
+    "url": "https://github.com/idoru/influxdb-mcp-server",
+    "description": "** - Run queries against InfluxDB OSS API v2.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140450"
+  },
+  {
+    "name": "ipybox",
+    "url": "https://github.com/gradion-ai/ipybox",
+    "description": "** - Python code execution sandbox based on IPython and Docker. Stateful code execution, file transfer between host and container, configurable network access. See [ipybox MCP server](https://gradion-ai.github.io/ipybox/mcp-server/) for details.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140485"
+  },
+  {
+    "name": "JDBC",
+    "url": "https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jdbc",
+    "description": "** - Connect to any JDBC-compatible database and query, insert, update, delete, and more. Supports MySQL, PostgreSQL, Oracle, SQL Server, SQLite and [more](https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jdbc#supported-jdbc-variants).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140511"
+  },
+  {
+    "name": "lldb-mcp",
+    "url": "https://github.com/stass/lldb-mcp",
+    "description": "** - A Model Context Protocol server for LLDB that provides LLM-driven debugging.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140805"
+  },
+  {
+    "name": "mac-messages-mcp",
+    "url": "https://github.com/carterlasalle/mac_messages_mcp",
+    "description": "** - An MCP server that securely interfaces with your iMessage database via the Model Context Protocol (MCP), allowing LLMs to query and analyze iMessage conversations. It includes robust phone number validation, attachment processing, contact management, group chat handling, and full support for sending and receiving messages.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140928"
+  },
+  {
+    "name": "MariaDB",
+    "url": "https://github.com/abel9851/mcp-server-mariadb",
+    "description": "** - MariaDB database integration with configurable access controls in Python.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140962"
+  },
+  {
+    "name": "MCP on Android TV",
+    "url": "https://github.com/MiddlePoint-Solutions/mcp-on-android-tv",
+    "description": "** - A Model Context Protocol (MCP) server running directly on your Android TV with bundeld access to ADB on-device.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141045"
+  },
+  {
+    "name": "MCP Toolz",
+    "url": "https://github.com/taylorleese/mcp-toolz",
+    "description": "** - Context management, todo persistence, and AI second opinions for Claude Code. Save and restore contexts, code snippets, and todo lists across sessions and get feedback from ChatGPT, Claude, Gemini, and DeepSeek.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141092"
+  },
+  {
+    "name": "MCP-Database-Server",
+    "url": "https://github.com/executeautomation/mcp-database-server",
+    "description": "** - Fastest way to interact with your Database such as SQL Server, SQLite and PostgreSQL",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141119"
+  },
+  {
+    "name": "MCP-PostgreSQL-Ops",
+    "url": "https://github.com/call518/MCP-PostgreSQL-Ops",
+    "description": "** - Model Context Protocol (MCP) server for Apache Ambari API integration. This project provides tools for managing Hadoop clusters, including service operations, configuration management, status monitoring, and request tracking.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141195"
+  },
+  {
+    "name": "MongoDB",
+    "url": "https://github.com/kiliczsh/mcp-mongo-server",
+    "description": "** - A Model Context Protocol Server for MongoDB.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141461"
+  },
+  {
+    "name": "MongoDB & Mongoose",
+    "url": "https://github.com/nabid-pf/mongo-mongoose-mcp",
+    "description": "** - MongoDB MCP Server with Mongoose Schema and Validation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141467"
+  },
+  {
+    "name": "MongoDB Lens",
+    "url": "https://github.com/furey/mongodb-lens",
+    "description": "** - Full Featured MCP Server for MongoDB Databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141472"
+  },
+  {
+    "name": "MSSQL",
+    "url": "https://github.com/aekanun2020/mcp-server/",
+    "description": "** - MSSQL database integration with configurable access controls and schema inspection",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141488"
+  },
+  {
+    "name": "MSSQL",
+    "url": "https://github.com/JexinSam/mssql_mcp_server",
+    "description": "** (by jexin) - MCP Server for MSSQL database in Python",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141494"
+  },
+  {
+    "name": "MSSQL-MCP",
+    "url": "https://github.com/daobataotie/mssql-mcp",
+    "description": "** (by daobataotie) - MSSQL MCP that refer to the official website's SQLite MCP for modifications to adapt to MSSQL",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141499"
+  },
+  {
+    "name": "MSSQL-MCP-Node",
+    "url": "https://github.com/mihai-dulgheru/mssql-mcp-node",
+    "description": "** (by mihai - dulgheru) \u2013 Node.js MCP server for Microsoft SQL Server featuring auto-detected single / multi-database configs, execute-SQL and schema tools, robust Zod validation, and optional Express endpoints for local testing",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141506"
+  },
+  {
+    "name": "MSSQL-Python",
+    "url": "https://github.com/amornpan/py-mcp-mssql",
+    "description": "** (by amornpan) - A read-only Python implementation for MSSQL database access with enhanced security features, configurable access controls, and schema inspection capabilities. Focuses on safe database interaction through Python ecosystem.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141511"
+  },
+  {
+    "name": "MySQL",
+    "url": "https://github.com/benborla/mcp-server-mysql",
+    "description": "** (by benborla) - MySQL database integration in NodeJS with configurable access controls and schema inspection",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141528"
+  },
+  {
+    "name": "MySQL",
+    "url": "https://github.com/designcomputer/mysql_mcp_server",
+    "description": "** (by DesignComputer) - MySQL database integration in Python with configurable access controls and schema inspection",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141539"
+  },
+  {
+    "name": "MySQL-Server",
+    "url": "https://github.com/tonycai/mcp-mysql-server",
+    "description": "** (by TonyCai) - MySQL Database Integration using Python script with configurable access controls and schema inspection, usng stdio mode to suitable local deployment, you can run it in docker container.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141545"
+  },
+  {
+    "name": "Neo4j",
+    "url": "https://github.com/da-okazaki/mcp-neo4j-server",
+    "description": "** - A community built server that interacts with Neo4j Graph Database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141636"
+  },
+  {
+    "name": "NocoDB",
+    "url": "https://github.com/edwinbernadus/nocodb-mcp-server",
+    "description": "** - Read and write access to NocoDB database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141678"
+  },
+  {
+    "name": "Node Code Sandbox",
+    "url": "https://github.com/alfonsograziano/node-code-sandbox-mcp",
+    "description": "** \u2013 A Node.js MCP server that spins up isolated Docker - based sandboxes for executing JavaScript snippets with on-the-fly npm dependency installation",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141684"
+  },
+  {
+    "name": "OceanBase",
+    "url": "https://github.com/yuanoOo/oceanbase_mcp_server",
+    "description": "** - (by yuanoOo) A Model Context Protocol (MCP) server that enables secure interaction with OceanBase databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141761"
+  },
+  {
+    "name": "OneCite",
+    "url": "https://github.com/HzaCode/OneCite",
+    "description": "** - Universal citation management and academic reference toolkit. Generate citations from DOI, arXiv, titles, or URLs in multiple formats (BibTeX, APA, MLA). Supports 7+ literature types and 10+ academic databases with intelligent metadata completion.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141806"
+  },
+  {
+    "name": "Onyx MCP Sandbox",
+    "url": "https://github.com/avd1729/Onyx",
+    "description": "** \u2013 (by Aravind) A secure MCP server that executes code in isolated Docker sandboxes. Supports Python, Java, C, C++, JavaScript, and Rust. Provides the `run_code` tool, enforces CPU/memory limits, includes comprehensive tests, and detailed setup instructions.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141867"
+  },
+  {
+    "name": "OpenAlex.org MCP",
+    "url": "https://github.com/drAbreu/alex-mcp",
+    "description": "** - Professional MCP server providing ML-powered author disambiguation and comprehensive researcher profiles using the OpenAlex database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141898"
+  },
+  {
+    "name": "OpenLink Generic Java Database Connectivity",
+    "url": "https://github.com/OpenLinkSoftware/mcp-jdbc-server",
+    "description": "** - Generic Database Management System (DBMS) access via Open Database Connectivity (ODBC) Connectors (Drivers)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141965"
+  },
+  {
+    "name": "OpenLink Generic Open Database Connectivity",
+    "url": "https://github.com/OpenLinkSoftware/mcp-odbc-server",
+    "description": "** - Generic Database Management System (DBMS) access via Open Database Connectivity (ODBC) Connectors (Drivers)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141971"
+  },
+  {
+    "name": "OpenLink Generic Python Open Database Connectivity",
+    "url": "https://github.com/OpenLinkSoftware/mcp-pyodbc-server",
+    "description": "** - Generic Database Management System (DBMS) access via Open Database Connectivity (ODBC) Connectors (Drivers) for PyODBC",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141976"
+  },
+  {
+    "name": "OpenLink Generic SQLAlchemy Object-Relational Database Connectivity for PyODBC",
+    "url": "https://github.com/OpenLinkSoftware/mcp-sqlalchemy-server",
+    "description": "** - Generic Database Management System (DBMS) access via SQLAlchemy (PyODBC) Connectors (Drivers)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141982"
+  },
+  {
+    "name": "Optimade MCP",
+    "url": "https://github.com/dianfengxiaobo/optimade-mcp-server",
+    "description": "** - An MCP server conducts real-time material science data queries with the Optimade database (for example, elemental composition, crystal structure).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142049"
+  },
+  {
+    "name": "Oracle",
+    "url": "https://github.com/marcelo-ochoa/servers",
+    "description": "** (by marcelo-ochoa) - Oracle Database integration in NodeJS with configurable access controls, query explain, stats and schema inspection",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142055"
+  },
+  {
+    "name": "Oracle Cloud Infrastructure (OCI)",
+    "url": "https://github.com/karthiksuku/oci-mcp",
+    "description": "** (by karthiksukumar) - Python MCP server for OCI infrastructure (Compute, Autonomous Database, Object Storage). Read-heavy by default with safe instance actions (start/stop/reset). Includes Claude Desktop config and `.env` compartment scoping.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142061"
+  },
+  {
+    "name": "pgtuner_mcp",
+    "url": "https://github.com/isdaniel/pgtuner_mcp",
+    "description": "** - provides AI-powered PostgreSQL performance tuning capabilities.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142160"
+  },
+  {
+    "name": "Pharos",
+    "url": "https://github.com/QuentinCody/pharos-mcp-server",
+    "description": "** - Unofficial MCP server for the Pharos database by the National Center for Advancing Translational Sciences (NCATS), providing access to target, drug, and disease information for drug discovery research.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142166"
+  },
+  {
+    "name": "Podbean",
+    "url": "https://github.com/amurshak/podbeanMCP",
+    "description": "** - MCP server for managing your podcasts, episodes, and analytics through the Podbean API. Allows for updating, adding, deleting podcasts, querying show description, notes, analytics, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142219"
+  },
+  {
+    "name": "PostgreSQL",
+    "url": "https://github.com/ahmedmustahid/postgres-mcp-server",
+    "description": "** - A PostgreSQL MCP server offering dual HTTP/Stdio transports for database schema inspection and read-only query execution with session management and Podman(or Docker) support.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142226"
+  },
+  {
+    "name": "py-mcp-qdrant-rag",
+    "url": "https://github.com/amornpan/py-mcp-qdrant-rag",
+    "description": "** (by amornpan) - A Model Context Protocol server implementation that provides RAG capabilities through Qdrant vector database integration, enabling AI agents to perform semantic search and document retrieval with local or cloud-based embedding generation support across Mac, Linux, and Windows platforms.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142313"
+  },
+  {
+    "name": "pydantic/pydantic-ai/mcp-run-python",
+    "url": "https://github.com/pydantic/pydantic-ai/tree/main/mcp-run-python",
+    "description": "** - Run Python code in a secure sandbox via MCP tool calls, powered by Deno and Pyodide",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142346"
+  },
+  {
+    "name": "RCSB PDB",
+    "url": "https://github.com/QuentinCody/rcsb-pdb-mcp-server",
+    "description": "** - Unofficial MCP server for the Research Collaboratory for Structural Bioinformatics Protein Data Bank (RCSB PDB), providing access to 3D protein structures, experimental data, and structural bioinformatics information.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142449"
+  },
+  {
+    "name": "Redbee",
+    "url": "https://github.com/Tamsi/redbee-mcp",
+    "description": "** - Redbee MCP server that provides support for interacting with Redbee API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142460"
+  },
+  {
+    "name": "Redis",
+    "url": "https://github.com/GongRzhe/REDIS-MCP-Server",
+    "description": "** - Redis database operations and caching microservice server with support for key-value operations, expiration management, and pattern-based key listing.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142471"
+  },
+  {
+    "name": "Redis",
+    "url": "https://github.com/prajwalnayak7/mcp-server-redis",
+    "description": "** MCP server to interact with Redis Server, AWS Memory DB, etc for caching or other use-cases where in-memory and key-value based storage is appropriate",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142477"
+  },
+  {
+    "name": "SchemaCrawler",
+    "url": "https://github.com/schemacrawler/SchemaCrawler-MCP-Server-Usage",
+    "description": "** - Connect to any relational database, and be able to get valid SQL, and ask questions like what does a certain column prefix mean.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142592"
+  },
+  {
+    "name": "SchemaFlow",
+    "url": "https://github.com/CryptoRadi/schemaflow-mcp-server",
+    "description": "** - Real-time PostgreSQL & Supabase database schema access for AI-IDEs via Model Context Protocol. Provides live database context through secure SSE connections with three powerful tools: get_schema, analyze_database, and check_schema_alignment. [SchemaFlow](https://schemaflow.dev)",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142604"
+  },
+  {
+    "name": "SEC EDGAR",
+    "url": "https://github.com/stefanoamorelli/sec-edgar-mcp",
+    "description": "** - (by Stefano Amorelli) A community Model Context Protocol Server to access financial filings and data through the U.S. Securities and Exchange Commission ([SEC](https://www.sec.gov/)) `Electronic Data Gathering, Analysis, and Retrieval` ([EDGAR](https://www.sec.gov/submit-filings/about-edgar)) database",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142681"
+  },
+  {
+    "name": "Snowflake",
+    "url": "https://github.com/Snowflake-Labs/mcp",
+    "description": "** - Open-source MCP server for Snowflake from official Snowflake-Labs supports prompting Cortex Agents, querying structured & unstructured data, object management, SQL execution, semantic view querying, and more. RBAC, fine-grained CRUD controls, and all authentication methods supported.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142805"
+  },
+  {
+    "name": "Snowflake",
+    "url": "https://github.com/isaacwasserman/mcp-snowflake-server",
+    "description": "** - This MCP server enables LLMs to interact with Snowflake databases, allowing for secure and controlled data operations.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142829"
+  },
+  {
+    "name": "Squad\u202fAI",
+    "url": "https://github.com/the-basilisk-ai/squad-mcp",
+    "description": "** \u2013 Product\u2011discovery and strategy platform integration. Create, query and update opportunities, solutions, outcomes, requirements and feedback from any MCP\u2011aware LLM.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.142908"
+  },
+  {
+    "name": "Teradata",
+    "url": "https://github.com/arturborycki/mcp-teradata",
+    "description": "** - his MCP server enables LLMs to interact with Teradata databases. This MCP Server support tools and prompts for multi task data analytics",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143129"
+  },
+  {
+    "name": "Thales CDSP CAKM MCP Server",
+    "url": "https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server",
+    "description": "** - An MCP server for the Thales CipherTrust Data Security Platform (CDSP) Cloud Key Management (CAKM) connector. This MCP server supports Ms SQL and Oracle databases.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143152"
+  },
+  {
+    "name": "TigerGraph",
+    "url": "https://github.com/custom-discoveries/TigerGraph_MCP",
+    "description": "** - A community built MCP server that interacts with TigerGraph Graph Database.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143237"
+  },
+  {
+    "name": "TMDB",
+    "url": "https://github.com/Laksh-star/mcp-server-tmdb",
+    "description": "** - This MCP server integrates with The Movie Database (TMDB) API to provide movie information, search capabilities, and recommendations.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143275"
+  },
+  {
+    "name": "User Feedback",
+    "url": "https://github.com/mrexodia/user-feedback-mcp",
+    "description": "** - Simple MCP Server to enable a human-in-the-loop workflow in tools like Cline and Cursor.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143461"
+  },
+  {
+    "name": "Vertica",
+    "url": "https://github.com/nolleh/mcp-vertica",
+    "description": "** - Vertica database integration in Python with configurable access controls and schema inspection",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143495"
+  },
+  {
+    "name": "vulnicheck",
+    "url": "https://github.com/andrasfe/vulnicheck",
+    "description": "** - Real-time Python package vulnerability scanner that checks dependencies against OSV and NVD databases, providing comprehensive security analysis with CVE details, lock file support, and actionable upgrade recommendations.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143564"
+  },
+  {
+    "name": "Windsor",
+    "url": "https://github.com/windsor-ai/windsor_mcp",
+    "description": "** - Windsor MCP (Model Context Protocol) enables your LLM to query, explore, and analyze your full-stack business data integrated into Windsor.ai with zero SQL writing or custom scripting.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143671"
+  },
+  {
+    "name": "XiYan",
+    "url": "https://github.com/XGenerationLab/xiyan_mcp_server",
+    "description": "** - \ud83d\uddc4\ufe0f An MCP server that supports fetching data from a database using natural language queries, powered by XiyanSQL as the text-to-SQL LLM.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143761"
+  },
+  {
+    "name": "ZincBind",
+    "url": "https://github.com/QuentinCody/zincbind-mcp-server",
+    "description": "** - Unofficial MCP server for ZincBind, providing access to a comprehensive database of zinc binding sites in proteins, structural coordination data, and metalloproteomics research information.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143879"
+  },
+  {
+    "name": "mxcp",
+    "url": "https://github.com/raw-labs/mxcp",
+    "description": "** (Python) - Open-source framework for building enterprise-grade MCP servers using just YAML, SQL, and Python, with built-in auth, monitoring, ETL and policy enforcement.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143972"
+  },
+  {
+    "name": "ClickHouse",
+    "url": "https://github.com/ClickHouse/mcp-clickhouse",
+    "description": "** - Query your [ClickHouse](https://clickhouse.com/) database server.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.389907"
+  },
+  {
+    "name": "dbt",
+    "url": "https://github.com/dbt-labs/dbt-mcp",
+    "description": "** - Official MCP server for [dbt (data build tool)](https://www.getdbt.com/product/what-is-dbt) providing integration with dbt Core/Cloud CLI, project metadata discovery, model information, and semantic layer querying capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390061"
+  },
+  {
+    "name": "DreamFactory",
+    "url": "https://github.com/dreamfactorysoftware/df-mcp/",
+    "description": "** - An MCP server for securely (via RBAC) talking to on-premise and cloud MS SQL Server, MySQL, PostgreSQL databases and other data sources.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390106"
+  },
+  {
+    "name": "InstantDB",
+    "url": "https://github.com/instantdb/instant/tree/main/client/packages/mcp",
+    "description": "** - Create, manage, and update applications on InstantDB, the modern Firebase.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390359"
+  },
+  {
+    "name": "MailSandbox",
+    "url": "https://github.com/btafoya/mailsandbox",
+    "description": "** - MailSandbox (a fork of Mailpit) is a fast, zero-dependency email testing tool & API with a web UI, SMTP server, Postmark API emulation, and MCP server for AI-assisted debugging.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390469"
+  },
+  {
+    "name": "Prisma Postgres",
+    "url": "https://github.com/prisma/mcp",
+    "description": "** - Gives LLMs the ability to manage Prisma Postgres databases (e.g. spin up new databases and run migrations or queries)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390632"
+  },
+  {
+    "name": "Android MCP",
+    "url": "https://github.com/minhalvp/android-mcp-server",
+    "description": "** - \ud83d\udcf2 An MCP server that provides control over Android devices through ADB. Offers device screenshot capture, UI layout analysis, package management, and ADB command execution capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.390927"
+  },
+  {
+    "name": "bytebase/dbhub",
+    "url": "https://github.com/bytebase/dbhub",
+    "description": "** \u2013 \ud83d\udcc7 Universal database MCP server supporting mainstream databases.\\",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391009"
+  },
+  {
+    "name": "Database",
+    "url": "https://github.com/TheRaLabs/legion-mcp",
+    "description": "** (by Legion AI) - Universal database MCP server supporting multiple database types including PostgreSQL, Redshift, CockroachDB, MySQL, RDS MySQL, Microsoft SQL Server, BigQuery, Oracle DB, and SQLite",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391097"
+  },
+  {
+    "name": "dbt-docs",
+    "url": "https://github.com/mattijsdp/dbt-docs-mcp",
+    "description": "** - MCP server for dbt-core (OSS) users as the official dbt MCP only supports dbt Cloud. Supports project metadata, model and column-level lineage and dbt documentation.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391111"
+  },
+  {
+    "name": "Gru Sandbox",
+    "url": "https://github.com/babelcloud/gru-sandbox",
+    "description": "** - Gru-sandbox(gbox) is an open source project that provides a self-hostable sandbox for MCP integration or other AI agent usecases.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391244"
+  },
+  {
+    "name": "libSQL by xexr",
+    "url": "https://github.com/Xexr/mcp-libsql",
+    "description": "** - MCP server for libSQL databases with comprehensive security and management tools. Supports file, local HTTP, and remote Turso databases with connection pooling, transaction support, and 6 specialized database tools.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391389"
+  },
+  {
+    "name": "Mongo",
+    "url": "https://github.com/QuantGeekDev/mongo-mcp",
+    "description": "** - A Model Context Protocol (MCP) server that enables LLMs to interact directly with MongoDB databases",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391526"
+  },
+  {
+    "name": "OSV",
+    "url": "https://github.com/StacklokLabs/osv-mcp",
+    "description": "** - Access the [OSV (Open Source Vulnerabilities) database](https://osv.dev/) for vulnerability information. Query vulnerabilities by package version or commit, batch query multiple packages, and get detailed vulnerability information by ID.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391594"
+  },
+  {
+    "name": "run-sql-connectorx",
+    "url": "https://github.com/gigamori/mcp-run-sql-connectorx",
+    "description": "** - Execute SQL (PostgreSQL, MariaDB, BigQuery, MS SQL Server, RedShift, etc.) via ConnectorX and stream results to CSV/Parquet. MCP tool: run_sql.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391702"
+  },
+  {
+    "name": "SQLite",
+    "url": "https://github.com/panasenco/mcp-sqlite",
+    "description": "** - MCP server for SQLite files. Supports Datasette-compatible metadata!",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391779"
+  },
+  {
+    "name": "centralmind/gateway",
+    "url": "https://github.com/centralmind/gateway",
+    "description": "** - CLI that generates MCP tools based on your Database schema and data using AI and host as REST, MCP or MCP-SSE server",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.392050"
+  },
+  {
+    "name": "julien040/anyquery",
+    "url": "https://github.com/julien040/anyquery",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 \u2601\ufe0f - Query more than 40 apps with one binary using SQL. It can also connect to your PostgreSQL, MySQL, or SQLite compatible database. Local-first and private by design.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562401"
+  },
+  {
+    "name": "mindsdb/mindsdb",
+    "url": "https://github.com/mindsdb/mindsdb",
+    "description": "Connect and unify data across various platforms and databases with [MindsDB as a single MCP server](https://docs.mindsdb.com/mcp/overview).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562428"
+  },
+  {
+    "name": "drakonkat/wizzy-mcp-tmdb",
+    "url": "https://github.com/drakonkat/wizzy-mcp-tmdb",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - A MCP server for The Movie Database API that enables AI assistants to search and retrieve movie, TV show, and person information.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562528"
+  },
+  {
+    "name": "JamesANZ/medical-mcp",
+    "url": "https://github.com/JamesANZ/medical-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - An MCP server that provides access to medical information, drug databases, and healthcare resources. Enables AI assistants to query medical data, drug interactions, and clinical guidelines.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562643"
+  },
+  {
+    "name": "longevity-genie/opengenes-mcp",
+    "url": "https://github.com/longevity-genie/opengenes-mcp",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udc0d \ud83c\udfe0 \u2601\ufe0f - MCP server for a queryable database for aging and longevity research from the OpenGenes project.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562663"
+  },
+  {
+    "name": "longevity-genie/synergy-age-mcp",
+    "url": "https://github.com/longevity-genie/synergy-age-mcp",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udc0d \ud83c\udfe0 \u2601\ufe0f - MCP server for the SynergyAge database of synergistic and antagonistic genetic interactions in longevity.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562668"
+  },
+  {
+    "name": "redis/mcp-redis-cloud",
+    "url": "https://github.com/redis/mcp-redis-cloud",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Manage your Redis Cloud resources effortlessly using natural language. Create databases, monitor subscriptions, and configure cloud deployments with simple commands.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.562991"
+  },
+  {
+    "name": "r33drichards/mcp-js",
+    "url": "https://github.com/r33drichards/mcp-js",
+    "description": "\ud83e\udd80 \ud83c\udfe0 \ud83d\udc27 \ud83c\udf4e - A Javascript code execution sandbox that uses v8 to isolate code to run AI generated javascript locally without fear. Supports heap snapshotting for persistent sessions.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563097"
+  },
+  {
+    "name": "shashankss1205/codegraphcontext",
+    "url": "https://github.com/Shashankss1205/CodeGraphContext",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 An MCP server that indexes local code into a graph database to provide context to AI assistants with a graphical code visualizations for humans.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563230"
+  },
+  {
+    "name": "hannesrudolph/imessage-query-fastmcp-mcp-server",
+    "url": "https://github.com/hannesrudolph/imessage-query-fastmcp-mcp-server",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83c\udf4e - An MCP server that provides safe access to your iMessage database through Model Context Protocol (MCP), enabling LLMs to query and analyze iMessage conversations with proper phone number validation and attachment handling",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563351"
+  },
+  {
+    "name": "madbonez/caldav-mcp",
+    "url": "https://github.com/madbonez/caldav-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Universal MCP server for CalDAV protocol integration. Works with any CalDAV-compatible calendar server including Yandex Calendar, Google Calendar (via CalDAV), Nextcloud, ownCloud, Apple iCloud, and others. Supports creating events with recurrence, categories, priority, attendees, reminders, searching events, and retrieving events by UID.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563405"
+  },
+  {
+    "name": "alexanderzuev/supabase-mcp-server",
+    "url": "https://github.com/alexander-zuev/supabase-mcp-server",
+    "description": "Supabase MCP Server with support for SQL query execution and database exploration tools",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563492"
+  },
+  {
+    "name": "bram2w/baserow",
+    "url": "https://github.com/bram2w/baserow",
+    "description": "Baserow database integration with table search, list, and row create, read, update, and delete capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563505"
+  },
+  {
+    "name": "c4pt0r/mcp-server-tidb",
+    "url": "https://github.com/c4pt0r/mcp-server-tidb",
+    "description": "\ud83d\udc0d \u2601\ufe0f - TiDB database integration with schema inspection and query capabilities",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563508"
+  },
+  {
+    "name": "crystaldba/postgres-mcp",
+    "url": "https://github.com/crystaldba/postgres-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - All-in-one MCP server for Postgres development and operations, with tools for performance analysis, tuning, and health checks",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563563"
+  },
+  {
+    "name": "davewind/mysql-mcp-server",
+    "url": "https://github.com/dave-wind/mysql-mcp-server",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 A \u2013\u00a0user-friendly read-only mysql mcp server for cursor and n8n...",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563570"
+  },
+  {
+    "name": "f4ww4z/mcp-mysql-server",
+    "url": "https://github.com/f4ww4z/mcp-mysql-server",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - Node.js-based MySQL database integration that provides secure MySQL database operations",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563590"
+  },
+  {
+    "name": "FreePeak/db-mcp-server",
+    "url": "https://github.com/FreePeak/db-mcp-server",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 \u2013 A high-performance multi-database MCP server built with Golang, supporting MySQL & PostgreSQL (NoSQL coming soon). Includes built-in tools for query execution, transaction management, schema exploration, query building, and performance analysis, with seamless Cursor integration for enhanced database workflows.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563605"
+  },
+  {
+    "name": "hannesrudolph/sqlite-explorer-fastmcp-mcp-server",
+    "url": "https://github.com/hannesrudolph/sqlite-explorer-fastmcp-mcp-server",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - An MCP server that provides safe, read-only access to SQLite databases through Model Context Protocol (MCP). This server is built with the FastMCP framework, which enables LLMs to explore and query SQLite databases with built-in safety features and query validation.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563645"
+  },
+  {
+    "name": "InfluxData/influxdb3_mcp_server",
+    "url": "https://github.com/influxdata/influxdb3_mcp_server",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udcc7 \ud83c\udfe0 \u2601\ufe0f - Official MCP server for InfluxDB 3 Core/Enterprise/Cloud Dedicated",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563663"
+  },
+  {
+    "name": "JaviMaligno/postgres_mcp",
+    "url": "https://github.com/JaviMaligno/postgres_mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - PostgreSQL MCP server with 14 tools for querying, schema exploration, and table analysis. Features security-first design with SQL injection prevention and read-only by default.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563676"
+  },
+  {
+    "name": "jovezhong/mcp-timeplus",
+    "url": "https://github.com/jovezhong/mcp-timeplus",
+    "description": "\ud83d\udc0d \u2601\ufe0f - MCP server for Apache Kafka and Timeplus. Able to list Kafka topics, poll Kafka messages, save Kafka data locally and query streaming data with SQL via Timeplus",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563686"
+  },
+  {
+    "name": "jparkerweb/mcp-sqlite",
+    "url": "https://github.com/jparkerweb/mcp-sqlite",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - Model Context Protocol (MCP) server that provides comprehensive SQLite database interaction capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563689"
+  },
+  {
+    "name": "KashiwaByte/vikingdb-mcp-server",
+    "url": "https://github.com/KashiwaByte/vikingdb-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - VikingDB integration with collection and index introduction, vector store and search capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563692"
+  },
+  {
+    "name": "ktanaka101/mcp-server-duckdb",
+    "url": "https://github.com/ktanaka101/mcp-server-duckdb",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - DuckDB database integration with schema inspection and query capabilities",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563698"
+  },
+  {
+    "name": "montumodi/mongodb-atlas-mcp-server",
+    "url": "https://github.com/montumodi/mongodb-atlas-mcp-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83e\ude9f \ud83c\udf4e \ud83d\udc27 - A Model Context Protocol (MCP) that provides access to the MongoDB Atlas API. This server wraps the `mongodb-atlas-api-client` package to expose MongoDB Atlas functionality through MCP tools.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563719"
+  },
+  {
+    "name": "pilat/mcp-datalink",
+    "url": "https://github.com/pilat/mcp-datalink",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - MCP server for secure database access (PostgreSQL, MySQL, SQLite) with parameterized queries and schema inspection",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563773"
+  },
+  {
+    "name": "redis/mcp-redis",
+    "url": "https://github.com/redis/mcp-redis",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - The Redis official MCP Server offers an interface to manage and search data in Redis.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563841"
+  },
+  {
+    "name": "runekaagaard/mcp-alchemy",
+    "url": "https://github.com/runekaagaard/mcp-alchemy",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - Universal SQLAlchemy-based database integration supporting PostgreSQL, MySQL, MariaDB, SQLite, Oracle, MS SQL Server and many more databases. Features schema and relationship inspection, and large dataset analysis capabilities.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563844"
+  },
+  {
+    "name": "skysqlinc/skysql-mcp",
+    "url": "https://github.com/skysqlinc/skysql-mcp",
+    "description": "\ud83c\udf96\ufe0f \u2601\ufe0f - Serverless MariaDB Cloud DB MCP server. Tools to launch, delete, execute SQL and work with DB level AI agents for accurate text-2-sql and conversations.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563864"
+  },
+  {
+    "name": "subnetmarco/pgmcp",
+    "url": "https://github.com/subnetmarco/pgmcp",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 - Natural language PostgreSQL queries with automatic streaming, read-only safety, and universal database compatibility.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563870"
+  },
+  {
+    "name": "tradercjz/dolphindb-mcp-server",
+    "url": "https://github.com/tradercjz/dolphindb-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - TDolphinDB database integration with schema inspection and query capabilities",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563883"
+  },
+  {
+    "name": "wenb1n-dev/mysql_mcp_server_pro",
+    "url": "https://github.com/wenb1n-dev/mysql_mcp_server_pro",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - Supports SSE, STDIO; not only limited to MySQL's CRUD functionality; also includes database exception analysis capabilities; controls database permissions based on roles; and makes it easy for developers to extend tools with customization",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563903"
+  },
+  {
+    "name": "wenb1n-dev/SmartDB_MCP",
+    "url": "https://github.com/wenb1n-dev/SmartDB_MCP",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - A universal database MCP server supporting simultaneous connections to multiple databases. It provides tools for database operations, health analysis, SQL optimization, and more. Compatible with mainstream databases including MySQL, PostgreSQL, SQL Server, MariaDB, Dameng, and Oracle. Supports Streamable HTTP, SSE, and STDIO; integrates OAuth 2.0; and is designed for easy customization and extension by developers.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563906"
+  },
+  {
+    "name": "wenerme/wener-mssql-mcp",
+    "url": "https://github.com/wenerme/wode/tree/develop/packages/wener-mssql-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - MSSQL database integration with schema inspection and query capabilities",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563948"
+  },
+  {
+    "name": "yincongcyincong/VictoriaMetrics-mcp-server",
+    "url": "https://github.com/yincongcyincong/VictoriaMetrics-mcp-server",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - An MCP server for interacting with VictoriaMetrics database.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563983"
+  },
+  {
+    "name": "Zhwt/go-mcp-mysql",
+    "url": "https://github.com/Zhwt/go-mcp-mysql",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 \u2013 Easy to use, zero dependency MySQL MCP server built with Golang with configurable readonly mode and schema inspection.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563993"
+  },
+  {
+    "name": "akramIOT/MCP_AI_SOC_Sher",
+    "url": "https://github.com/akramIOT/MCP_AI_SOC_Sher",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83d\udcc7 - MCP Server to do dynamic AI SOC Security Threat analysis for a  Text2SQL  AI Agent.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564109"
+  },
+  {
+    "name": "endorhq/cli",
+    "url": "https://github.com/endorhq/cli",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 \ud83e\ude9f \ud83d\udc27 \ud83c\udf4e - Endor lets your AI agents run services like MariaDB, Postgres, Redis, Memcached, Alpine, or Valkey in isolated sandboxes. Get pre-configured applications that boot in less than 5 seconds.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564270"
+  },
+  {
+    "name": "InsForge/insforge-mcp",
+    "url": "https://github.com/InsForge/insforge-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - AI-native backend-as-a-service platform enabling AI agents to build and manage full-stack applications. Provides Auth, Database (PostgreSQL), Storage, and Functions as production-grade infrastructure, reducing MVP development time from weeks to hours.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564375"
+  },
+  {
+    "name": "j4c0bs/mcp-server-sql-analyzer",
+    "url": "https://github.com/j4c0bs/mcp-server-sql-analyzer",
+    "description": "\ud83d\udc0d - MCP server that provides SQL analysis, linting, and dialect conversion using [SQLGlot](https://github.com/tobymao/sqlglot)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564394"
+  },
+  {
+    "name": "kindly-software/kdb",
+    "url": "https://github.com/kindly-software/kdb",
+    "description": "\ud83e\udd80 \u2601\ufe0f - AI-powered time-travel debugger with bidirectional execution replay, audit-compliant hash-chain logging, and SIMD-accelerated stack unwinding. Free Hobby tier available.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564461"
+  },
+  {
+    "name": "Webvizio/mcp",
+    "url": "https://github.com/Webvizio/mcp",
+    "description": "\ud83c\udf96\ufe0f \ud83d\udcc7 - Automatically converts feedback and bug reports from websites and web apps into actionable, context-enriched developer tasks. Delivered straight to your AI coding tools, the Webvizio MCP Server ensures your AI agent has all the data it needs to solve tasks with speed and accuracy.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564826"
+  },
+  {
+    "name": "kdqed/zaturn",
+    "url": "https://github.com/kdqed/zaturn",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83e\ude9f \ud83d\udc27 \ud83c\udf4e - Link multiple data sources (SQL, CSV, Parquet, etc.) and ask AI to analyze the data for insights and visualizations.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.564991"
+  },
+  {
+    "name": "kukapay/modbus-mcp",
+    "url": "https://github.com/kukapay/modbus-mcp",
+    "description": "\ud83d\udc0d \ud83d\udcdf - An MCP server that standardizes and contextualizes industrial Modbus data.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565038"
+  },
+  {
+    "name": "nckhemanth0/subscription-tracker-mcp",
+    "url": "https://github.com/nckhemanth0/subscription-tracker-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83c\udfe0 - MCP server for intelligent subscription management with Gmail + MySQL integration.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565567"
+  },
+  {
+    "name": "olgasafonova/gleif-mcp-server",
+    "url": "https://github.com/olgasafonova/gleif-mcp-server",
+    "description": "\ud83c\udfce\ufe0f \u2601\ufe0f - Access the Global Legal Entity Identifier (LEI) database for company verification, KYC, and corporate ownership research via GLEIF's public API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565579"
+  },
+  {
+    "name": "HatmanStack/ragstack-mcp",
+    "url": "https://github.com/HatmanStack/RAGStack-Lambda/tree/main/src/ragstack-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - MCP server for RAGStack serverless knowledge bases. Search, chat with AI-generated answers, upload documents/media, scrape websites, and analyze metadata through an AWS-powered RAG pipeline (Lambda, Bedrock, S3, DynamoDB).",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565879"
+  },
+  {
+    "name": "JamesANZ/memory-mcp",
+    "url": "https://github.com/JamesANZ/memory-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - An MCP server that stores and retrieves memories from multiple LLMs using MongoDB. Provides tools for saving, retrieving, adding, and clearing conversation memories with timestamps and LLM identification.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565886"
+  },
+  {
+    "name": "jcdickinson/simplemem",
+    "url": "https://github.com/jcdickinson/simplemem",
+    "description": "\ud83c\udfce\ufe0f \u2601\ufe0f \ud83d\udc27 - A simple memory tool for coding agents using DuckDB and VoyageAI.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565889"
+  },
+  {
+    "name": "nonatofabio/local-faiss-mcp",
+    "url": "https://github.com/nonatofabio/local_faiss_mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 \ud83c\udf4e \ud83d\udc27 - Local FAISS vector database for RAG with document ingestion (PDF/TXT/MD/DOCX), semantic search, re-ranking, and CLI tools for indexing and querying",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565956"
+  },
+  {
+    "name": "pi22by7/In-Memoria",
+    "url": "https://github.com/pi22by7/In-Memoria",
+    "description": "\ud83d\udcc7 \ud83e\udd80 \ud83c\udfe0 \ud83c\udf4e \ud83d\udc27 \ud83e\ude9f - Persistent intelligence infrastructure for agentic development that gives AI coding assistants cumulative memory and pattern learning. Hybrid TypeScript/Rust implementation with local-first storage using SQLite + SurrealDB for semantic analysis and incremental codebase understanding.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565976"
+  },
+  {
+    "name": "pomazanbohdan/memory-mcp-1file",
+    "url": "https://github.com/pomazanbohdan/memory-mcp-1file",
+    "description": "\ud83e\udd80 \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - A self-contained Memory server with single-binary architecture (embedded DB & models, no dependencies). Provides persistent semantic and graph-based memory for AI agents.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565988"
+  },
+  {
+    "name": "tomohiro-owada/devrag",
+    "url": "https://github.com/tomohiro-owada/devrag",
+    "description": "\ud83c\udfce\ufe0f \ud83c\udfe0 \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - Lightweight local RAG MCP server for semantic vector search over markdown documents. Reduces token consumption by 40x with sqlite-vec and multilingual-e5-small embeddings. Supports filtered search by directory and filename patterns.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566029"
+  },
+  {
+    "name": "louis030195/apollo-io-mcp",
+    "url": "https://github.com/louis030195/apollo-io-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - B2B sales intelligence and prospecting with Apollo.io. Search for prospects, enrich contacts with emails and phone numbers, discover companies by industry and size, and access Apollo's database of 275M+ contacts.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566259"
+  },
+  {
+    "name": "ananddtyagi/webpage-screenshot-mcp",
+    "url": "https://github.com/ananddtyagi/webpage-screenshot-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - A MCP server for taking screenshots of webpages to use as feedback during UI developement.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566569"
+  },
+  {
+    "name": "deadletterq/mcp-opennutrition",
+    "url": "https://github.com/deadletterq/mcp-opennutrition",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 - Local MCP server for searching 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566701"
+  },
+  {
+    "name": "Himalayas-App/himalayas-mcp",
+    "url": "https://github.com/Himalayas-App/himalayas-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - Access tens of thousands of remote job listings and company information. This public MCP server provides real-time access to Himalayas' remote jobs database.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.566789"
+  },
+  {
+    "name": "BurtTheCoder/mcp-shodan",
+    "url": "https://github.com/BurtTheCoder/mcp-shodan",
+    "description": "\ud83d\udcc7 \ud83e\ude9f \u2601\ufe0f - MCP server for querying the Shodan API and Shodan CVEDB. This server provides tools for IP lookups, device searches, DNS lookups, vulnerability queries, CPE lookups, and more.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567146"
+  },
+  {
+    "name": "HaroldFinchIFT/vuln-nist-mcp-server",
+    "url": "https://github.com/HaroldFinchIFT/vuln-nist-mcp-server",
+    "description": "\ud83d\udc0d \u2601\ufe0f\ufe0f \ud83c\udf4e \ud83e\ude9f \ud83d\udc27 - A Model Context Protocol (MCP) server for querying NIST National Vulnerability Database (NVD) API endpoints.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567222"
+  },
+  {
+    "name": "jaspertvdm/mcp-server-inject-bender",
+    "url": "https://github.com/jaspertvdm/mcp-server-inject-bender",
+    "description": "\ud83d\udc0d \u2601\ufe0f \ud83c\udfe0 - Security through absurdity: transforms SQL injection and XSS attempts into harmless comedy responses using AI-powered humor defense.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567234"
+  },
+  {
+    "name": "cobanov/teslamate-mcp",
+    "url": "https://github.com/cobanov/teslamate-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - A Model Context Protocol (MCP) server that provides access to your TeslaMate database, allowing AI assistants to query Tesla vehicle data and analytics.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567521"
+  },
+  {
+    "name": "Azure/azure-mcp",
+    "url": "https://github.com/Azure/azure-mcp",
+    "description": "Official Microsoft MCP server for Azure services including Storage, Cosmos DB, and Azure Monitor.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567769"
+  },
+  {
+    "name": "bart6114/my-bear-mcp-server",
+    "url": "https://github.com/bart6114/my-bear-mcp-server/",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e - Allows to read notes and tags for the Bear Note taking app, through a direct integration with Bear's sqlitedb.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567775"
+  },
+  {
+    "name": "Harry-027/JotDown",
+    "url": "https://github.com/Harry-027/JotDown",
+    "description": "\ud83e\udd80 \ud83c\udfe0 - An MCP server to create/update pages in Notion app & auto generate mdBooks from structured content.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567900"
+  },
+  {
+    "name": "mediar-ai/screenpipe",
+    "url": "https://github.com/mediar-ai/screenpipe",
+    "description": "\ud83c\udf96\ufe0f \ud83e\udd80 \ud83c\udfe0 \ud83c\udf4e Local-first system capturing screen/audio with timestamped indexing, SQL/embedding storage, semantic search, LLM-powered history analysis, and event-triggered actions - enables building context-aware AI agents through a NextJS plugin ecosystem.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568049"
+  },
+  {
+    "name": "sirmews/apple-notes-mcp",
+    "url": "https://github.com/sirmews/apple-notes-mcp",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - Allows the AI to read from your local Apple Notes database (macOS only)",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568226"
+  }
+]

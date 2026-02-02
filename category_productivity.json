@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Atlassian",
+    "url": "https://www.atlassian.com/platform/remote-mcp-server",
+    "description": "** - Securely interact with Jira work items and Confluence pages, and search across both.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.136411"
+  },
+  {
+    "name": "Notion",
+    "url": "https://github.com/makenotion/notion-mcp-server#readme",
+    "description": "** - This project implements an MCP server for the Notion API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137746"
+  },
+  {
+    "name": "Parallel Task MCP",
+    "url": "https://github.com/parallel-web/task-mcp",
+    "description": "** - Initiate Deep Research and Batch Tasks",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.137892"
+  },
+  {
+    "name": "Routine",
+    "url": "https://github.com/routineco/mcp-server",
+    "description": "** - MCP server to interact with [Routine](https://routine.co/): calendars, tasks, notes, etc.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138298"
+  },
+  {
+    "name": "Shortcut",
+    "url": "https://github.com/useshortcut/mcp-server-shortcut",
+    "description": "** - Access and implement all of your projects and tasks (Stories) from [Shortcut](https://shortcut.com/).",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138376"
+  },
+  {
+    "name": "Teradata",
+    "url": "https://github.com/Teradata/teradata-mcp-server",
+    "description": "** - This MCP Server support tools and prompts for multi task data analytics on a [Teradata](https://teradata.com) platform.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138522"
+  },
+  {
+    "name": "Todoist",
+    "url": "https://github.com/doist/todoist-ai",
+    "description": "** - Search, add, and update [Todoist](https://todoist.com) tasks, projects, sections, comments, and more.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.138598"
+  },
+  {
+    "name": "Apple Calendar",
+    "url": "https://github.com/Omar-v2/mcp-ical",
+    "description": "** - An MCP server that allows you to interact with your macOS Calendar through natural language, including features such as event creation, modification, schedule listing, finding free time slots etc.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139084"
+  },
+  {
+    "name": "computer-use-mcp",
+    "url": "https://github.com/domdomegg/computer-use-mcp",
+    "description": "** - Control your computer with screen capture, mouse, and keyboard capabilities for automated desktop interaction and task execution.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.139468"
+  },
+  {
+    "name": "Google Calendar",
+    "url": "https://github.com/v-3/google-calendar",
+    "description": "** - Integration with Google Calendar to check schedules, find time, and add/delete events",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140258"
+  },
+  {
+    "name": "Google Calendar",
+    "url": "https://github.com/nspady/google-calendar-mcp",
+    "description": "** - Google Calendar MCP Server for managing Google calendar events. Also supports searching for events by attributes like title and location.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140262"
+  },
+  {
+    "name": "Google Tasks",
+    "url": "https://github.com/zcaceres/gtasks-mcp",
+    "description": "** - Google Tasks API Model Context Protocol Server.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140285"
+  },
+  {
+    "name": "Jenkins",
+    "url": "https://github.com/jasonkylelol/jenkins-mcp-server",
+    "description": "** - This MCP server allow you to create Jenkins tasks.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.140514"
+  },
+  {
+    "name": "Notion",
+    "url": "https://github.com/suekou/mcp-notion-server",
+    "description": "** (by suekou) - Interact with Notion API.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.141695"
+  },
+  {
+    "name": "TickTick",
+    "url": "https://github.com/alexarevalo9/ticktick-mcp-server",
+    "description": "** - A Model Context Protocol (MCP) server designed to integrate with the TickTick task management platform, enabling intelligent context-aware task operations and automation.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143226"
+  },
+  {
+    "name": "Todoist",
+    "url": "https://github.com/abhiz123/todoist-mcp-server",
+    "description": "** - Interact with Todoist to manage your tasks.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143280"
+  },
+  {
+    "name": "TuriX Computer Automation MCP",
+    "url": "https://github.com/TurixAI/TuriX-CUA/tree/mac_mcp",
+    "description": "** - MCP server for helping automation control your computer complete your pre-setting task.",
+    "source": "modelcontextprotocol/servers",
+    "scraped_at": "2026-02-02T11:54:51.143367"
+  },
+  {
+    "name": "Notion",
+    "url": "https://github.com/danhilse/notion_mcp",
+    "description": "** - Integrates with Notion's API to manage personal todo list",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391565"
+  },
+  {
+    "name": "Project Manager",
+    "url": "https://github.com/croffasia/mcp-project-manager",
+    "description": "** - Hierarchical task management (ideas \u2192 epics \u2192 tasks) with CLI dashboard",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.391668"
+  },
+  {
+    "name": "arpitbatra123/mcp-googletasks",
+    "url": "https://github.com/arpitbatra123/mcp-googletasks",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - An MCP server to interface with the Google Tasks API",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563301"
+  },
+  {
+    "name": "Cactusinhand/mcp_server_notify",
+    "url": "https://github.com/Cactusinhand/mcp_server_notify",
+    "description": "\ud83d\udc0d \ud83c\udfe0 - A MCP server that send desktop notifications with sound effect when agent tasks are completed.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.563308"
+  },
+  {
+    "name": "kukapay/hyperliquid-whalealert-mcp",
+    "url": "https://github.com/kukapay/hyperliquid-whalealert-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - An MCP server that provides real-time whale alerts on Hyperliquid, flagging positions with a notional value exceeding $1 million.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.565461"
+  },
+  {
+    "name": "tom28881/mcp-jira-server",
+    "url": "https://github.com/tom28881/mcp-jira-server",
+    "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 - Comprehensive TypeScript MCP server for Jira with 20+ tools covering complete project management workflow: issue CRUD, sprint management, comments/history, attachments, batch operations.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567478"
+  },
+  {
+    "name": "foxintheloop/UpTier",
+    "url": "https://github.com/foxintheloop/UpTier",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83e\ude9f - Desktop task manager with clean To Do-style UI and 25+ MCP tools for prioritization, goal tracking, and multi-profile workflows.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567640"
+  },
+  {
+    "name": "takumi0706/google-calendar-mcp",
+    "url": "https://github.com/takumi0706/google-calendar-mcp",
+    "description": "\ud83d\udcc7 \u2601\ufe0f - An MCP server to interface with the Google Calendar API. Based on TypeScript.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567664"
+  },
+  {
+    "name": "wyattjoh/calendar-mcp",
+    "url": "https://github.com/wyattjoh/calendar-mcp",
+    "description": "\ud83d\udcc7 \ud83c\udfe0 \ud83c\udf4e - MCP server for accessing macOS Calendar events",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567687"
+  },
+  {
+    "name": "ankitmalik84/notion-mcp-server",
+    "url": "https://github.com/ankitmalik84/Agentic_Longterm_Memory/tree/main/src/notion_mcp_server",
+    "description": "\ud83d\udc0d \u2601\ufe0f - A comprehensive Model Context Protocol (MCP) server for Notion integration with enhanced functionality, robust error handling, production-ready\u00a0feature.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567748"
+  },
+  {
+    "name": "dev-mirzabicer/ticktick-sdk",
+    "url": "https://github.com/dev-mirzabicer/ticktick-sdk",
+    "description": "\ud83d\udc0d \u2601\ufe0f - Comprehensive async Python SDK for [TickTick](https://ticktick.com/) with MCP server support. Features 45 tools for tasks, projects, tags, habits, focus/pomodoro sessions, and user analytics.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567839"
+  },
+  {
+    "name": "ekkyarmandi/ticktick-mcp",
+    "url": "https://github.com/ekkyarmandi/ticktick-mcp",
+    "description": "\ud83d\udc0d \u2601\ufe0f - [TickTick](https://ticktick.com/) MCP server that integrates with TickTick's API to manage personal todo projects and the tasks.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.567852"
+  },
+  {
+    "name": "tqiqbal/mcp-confluence-server",
+    "url": "https://github.com/tqiqbal/mcp-confluence-server",
+    "description": "\ud83d\udc0d - A Model Context Protocol (MCP) server for interacting with Confluence Data Center via REST API.",
+    "source": "awesome_list:awesome-mcp-servers",
+    "scraped_at": "2026-02-02T11:54:51.568286"
+  }
+]

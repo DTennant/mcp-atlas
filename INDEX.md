@@ -1,6 +1,6 @@
 # MCP Servers Collection
 
-**Total servers:** 2556
+**Total servers:** 2557
 **Last updated:** 2026-02-02 11:54 UTC
 
 ## Categories
@@ -2411,7 +2411,7 @@
 - **[Upbit MCP Server](https://github.com/solangii/upbit-mcp-server)** - ** – An MCP server that enables real - time access to cryptocurrency prices, market summaries, and asset listings from the Upbit exchange.
 - **[whale-tracker-mcp](https://github.com/kukapay/whale-tracker-mcp)** - **  -  A mcp server for tracking cryptocurrency whale transactions.
 
-### Communication (72)
+### Communication (73)
 
 - **[ActionKit by Paragon](https://github.com/useparagon/paragon-mcp)** - ** - Connect to 130+ SaaS integrations (e.g. Slack, Salesforce, Gmail) with Paragon’s [ActionKit](https://www.useparagon.com/actionkit) API.
 - **[agentmail-toolkit/mcp](https://github.com/agentmail-to/agentmail-toolkit/tree/main/mcp)** - 🐍 💬 - An MCP server to create inboxes on the fly to send, receive, and take actions on email. We aren't AI agents for email, but email for AI Agents.
@@ -2484,6 +2484,7 @@
 - **[wishfinity/wishfinity-mcp-plusw](https://github.com/wishfinity/wishfinity-mcp-plusw)** - 📇 ☁️ 🏠 - Universal wishlist for AI shopping experiences. Save any product URL from any store to a wishlist. Works with Claude, ChatGPT, LangChain, n8n, and any MCP client.
 - **[wyattjoh/jmap-mcp](https://github.com/wyattjoh/jmap-mcp)** - 📇 ☁️ - A Model Context Protocol (MCP) server that provides tools for interacting with JMAP (JSON Meta Application Protocol) email servers. Built with Deno and using the jmap-jam client library.
 - **[X (Twitter)](https://github.com/vidhupv/x-mcp)** - ** (by vidhupv) - Create, manage and publish X/Twitter posts directly through Claude chat.
+- **[Xquik MCP Server](https://docs.xquik.com/mcp/overview)** - Remote MCP server for X data workflows, including search, extraction jobs, monitoring, webhooks, and account actions.
 - **[Zine](https://www.zine.ai)** - ** - Your memory, everywhere AI goes. Think iPhoto for your knowledge - upload and curate. Like ChatGPT but portable - context that travels with you.
 
 ### Monitoring (42)
@@ -2590,4 +2591,3 @@
 - **[tufantunc/ssh-mcp](https://github.com/tufantunc/ssh-mcp)** - 📇 🏠 🐧 🪟 - MCP server exposing SSH control for Linux and Windows servers via Model Context Protocol. Securely execute remote shell commands with password or SSH key authentication.
 - **[X (Twitter)](https://github.com/mbelinky/x-mcp-server)** - ** - Enhanced MCP server for Twitter/X with OAuth 2.0 support, v2 API media uploads, smart v1.1 fallbacks, and comprehensive rate limiting. Post tweets with text/media, search, and delete tweets programmatically.
 - **[ztxtxwd/open-feishu-mcp-server](https://github.com/ztxtxwd/open-feishu-mcp-server)** - 📇 ☁️ 🏠 - A Model Context Protocol (MCP) server with built-in Feishu OAuth authentication, supporting remote connections and providing comprehensive Feishu document management tools including block creation, content updates, and advanced features.
-

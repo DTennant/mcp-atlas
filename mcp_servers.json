@@ -17890,5 +17890,12 @@
     "description": "\ud83d\udc0d - AI Agents framework with 64+ built-in tools for search, memory, workflows, code execution, and file operations. Turn any AI assistant into a multi-agent system with MCP.",
     "source": "awesome_list:awesome-mcp-servers",
     "scraped_at": "2026-02-02T11:54:51.568369"
+  },
+  {
+    "name": "Xquik MCP Server",
+    "url": "https://docs.xquik.com/mcp/overview",
+    "description": "Remote MCP server for X data workflows, including search, extraction jobs, monitoring, webhooks, and account actions.",
+    "source": "manual:xquik-mcp-manifest",
+    "scraped_at": "2026-06-19T11:24:00.000000"
   }
 ]

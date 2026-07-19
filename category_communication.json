@@ -502,5 +502,12 @@
     "description": "\ud83d\udcc7 \u2601\ufe0f \ud83c\udfe0 - Universal wishlist for AI shopping experiences. Save any product URL from any store to a wishlist. Works with Claude, ChatGPT, LangChain, n8n, and any MCP client.",
     "source": "awesome_list:awesome-mcp-servers",
     "scraped_at": "2026-02-02T11:54:51.568315"
+  },
+  {
+    "name": "Xquik MCP Server",
+    "url": "https://docs.xquik.com/mcp/overview",
+    "description": "Remote MCP server for X data workflows, including search, extraction jobs, monitoring, webhooks, and account actions.",
+    "source": "manual:xquik-mcp-manifest",
+    "scraped_at": "2026-06-19T11:24:00.000000"
   }
 ]

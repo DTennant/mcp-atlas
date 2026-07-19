@@ -2,13 +2,13 @@
 
 **Your map to the Model Context Protocol universe**
 
-A comprehensive, searchable catalog of **2,556+ MCP servers** for AI agents. Automatically scraped and categorized from official sources and community lists.
+A comprehensive, searchable catalog of **2,557+ MCP servers** for AI agents. Automatically scraped and categorized from official sources and community lists.
 
 > *Find the right tools for your AI agent. Zero setup, maximum discovery.*
 
 ## 📊 Stats
 
-- **Total servers:** 2,556
+- **Total servers:** 2,557
 - **Categories:** 10
 - **Sources:** Official registry, GitHub, awesome lists
 - **Last updated:** See INDEX.md
@@ -24,7 +24,7 @@ A comprehensive, searchable catalog of **2,556+ MCP servers** for AI agents. Aut
   - `database` (230) - SQL, NoSQL, vector DBs
   - `cloud` (108) - AWS, Azure, GCP integrations
   - `finance` (96) - Crypto, payments, trading
-  - `communication` (72) - Slack, Discord, email
+  - `communication` (73) - Slack, Discord, email
   - `monitoring` (42) - Observability, logs, traces
   - `productivity` (30) - Notion, Jira, calendars
   - `security` (24) - Auth, credentials, scanning
@@ -114,7 +114,7 @@ The MCP ecosystem is **exploding**. Hundreds of tools are being built every week
 - Check multiple "awesome" lists
 - Hope you find what you need
 
-**MCP Atlas solves this.** One command, 2,556 servers, categorized and searchable.
+**MCP Atlas solves this.** One command, 2,557 servers, categorized and searchable.
 
 ## 🤝 Contributing
 

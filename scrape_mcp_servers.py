@@ -56,7 +56,17 @@ def scrape_github_topics():
     
     # Use gh CLI to search
     result = subprocess.run(
-        ["gh", "search", "repos", "mcp-server", "--topic", "--limit", "100", "--json", "name,url,description,stars"],
+        [
+            "gh",
+            "search",
+            "repos",
+            "--topic",
+            "mcp-server",
+            "--limit",
+            "100",
+            "--json",
+            "name,url,description,stargazersCount",
+        ],
         capture_output=True,
         text=True
     )
@@ -74,7 +84,7 @@ def scrape_github_topics():
                 "name": repo.get("name", ""),
                 "url": repo.get("url", ""),
                 "description": repo.get("description", ""),
-                "stars": repo.get("stars", 0),
+                "stars": repo.get("stargazersCount", 0),
                 "source": "github_topics",
                 "scraped_at": datetime.utcnow().isoformat()
             })
